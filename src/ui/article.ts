@@ -1,4 +1,4 @@
-import { myths, economics, sources, products, deployments, overview, partById, hopById, stillById } from "../content";
+import { myths, economics, sources, linksTested, products, deployments, overview, partById, hopById, stillById } from "../content";
 import { cite, escape } from "../ui/cite";
 import { BASE } from "../lib/base";
 import { apDate, apState } from "../viz/format";
@@ -293,7 +293,7 @@ export function renderSources(host: HTMLElement): void {
   const legend = el("p", "lede-p");
   legend.innerHTML = `Every document cited anywhere on this site is listed here, by who published it. <span class="tag tag-flock">Flock</span> is a document or page published by the company. <span class="tag tag-indep">Independent</span> means independent of Flock: a news report, a study, a teardown, or a report or dataset from an advocacy group, a researcher or another company. <span class="tag tag-gov">Government</span> is a legislature, agency, council or public-records release, and <span class="tag tag-gov">Court</span> a ruling. Elsewhere on the site, <span class="tag tag-unknown">Not verified</span> marks a statement that neither Flock nor an independent source confirms.`;
   host.appendChild(legend);
-  host.appendChild(el("p", "lede-p", `Each entry gives the document’s title where it has one, or a short description where it does not; a note under an entry is this site’s. The links were last checked on ${apDate(usual)}, unless an entry says otherwise.`));
+  host.appendChild(el("p", "lede-p", `Each entry gives the document’s title where it has one, or a short description where it does not; a note under an entry is this site’s. The cited facts were last confirmed on ${apDate(usual)}, unless an entry gives another date, and every link was tested on ${apDate(linksTested)}.`));
   const fine = el("p", "fine");
   fine.innerHTML = `Camera positions on the Outcomes page come from OpenStreetMap contributors via <a href="https://deflock.org" rel="noopener">DeFlock</a>. Corrections: open an issue on the repository. Model files are published under CC BY 4.0; code under MIT.`;
   host.appendChild(fine);

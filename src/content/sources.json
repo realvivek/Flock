@@ -1,5 +1,6 @@
 {
-  "$comment": "kind: flock = the company's own document or page; independent = teardown, journalism, research; government = legislature, agency, congressional; court = filings and rulings. lastVerified is the date the URL was last opened and the cited fact confirmed.",
+  "$comment": "kind: flock = the company's own document or page; independent = teardown, journalism, research; government = legislature, agency, congressional; court = filings and rulings. lastVerified is the date the URL was last opened and the cited fact confirmed. linksTested is the date every link was last requested in a full link check.",
+  "linksTested": "2026-11-29",
   "sources": [
     {
       "id": "flock-techspecs",
@@ -80,7 +81,7 @@
       "publisher": "Flock Safety",
       "url": "https://www.flocksafety.com/trust/data-privacy",
       "date": "2026",
-      "lastVerified": "2026-10-08"
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "flock-myths",
@@ -89,7 +90,7 @@
       "publisher": "Flock Safety",
       "url": "https://www.flocksafety.com/trust/myths-facts",
       "date": "2026",
-      "lastVerified": "2026-10-08"
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "flock-privacy-access",
@@ -116,7 +117,7 @@
       "publisher": "Flock Safety blog",
       "url": "https://www.flocksafety.com/blog/flock-guardrails-address-lpr-privacy-concerns-and-police-transparency",
       "date": "2026-08-13",
-      "lastVerified": "2026-09-04"
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "flock-statement-2025",
@@ -143,7 +144,7 @@
       "publisher": "Flock Safety",
       "url": "https://www.flocksafety.com/faq",
       "date": "2026",
-      "lastVerified": "2026-09-04"
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "flock-lpr-products",
@@ -162,15 +163,6 @@
       "url": "https://www.flocksafety.com/products/video-cameras",
       "date": "2026",
       "lastVerified": "2026-09-04"
-    },
-    {
-      "id": "flock-hacked",
-      "kind": "flock",
-      "title": "Has Flock been hacked?",
-      "publisher": "Flock Safety blog",
-      "url": "https://www.flocksafety.com/blog/has-flock-been-hacked",
-      "date": "2026-01-06",
-      "lastVerified": "2026-10-16"
     },
     {
       "id": "flock-terms-update",
@@ -560,15 +552,6 @@
       "lastVerified": "2026-09-04"
     },
     {
-      "id": "nbc-flock-2025",
-      "kind": "independent",
-      "title": "Police cameras track billions of license plates per month. Communities are pushing back. (Flock's website: over 20 billion scans a month)",
-      "publisher": "NBC News (Kevin Collier)",
-      "url": "https://www.nbcnews.com/tech/tech-news/flock-police-cameras-scan-billions-month-sparking-protests-rcna230037",
-      "date": "2025-11-01",
-      "lastVerified": "2026-10-08"
-    },
-    {
       "id": "roseville-71",
       "kind": "independent",
       "title": "Roseville PD analysis: 71% of 1,427 stolen/felony alerts involved misread plates (rate among alerts, not reads)",
@@ -719,7 +702,7 @@
       "publisher": "Finding Flock",
       "url": "https://www.findingflock.com/learn/flock-contract-cancellations",
       "date": "2026",
-      "lastVerified": "2026-10-08"
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "ca-sb34",
@@ -778,11 +761,11 @@
     {
       "id": "flock-field-tech-job",
       "kind": "flock",
-      "title": "Traveling Field Technician job posting (installs, maintenance, heights to 30 ft, bucket trucks)",
+      "title": "Field Technician job posting (installs and services cameras, solar panels and mounting poles; ladders, bucket trucks and lifts to 30 feet; pay $55,000 to $65,000 a year plus overtime; travel across a region)",
       "publisher": "Flock Safety careers (Ashby)",
-      "url": "https://jobs.ashbyhq.com/flock%20safety/d2373631-2d2d-46fb-bc4e-0e27a55bf2c4",
-      "date": "2026",
-      "lastVerified": "2026-09-04"
+      "url": "https://jobs.ashbyhq.com/Flock%20Safety/6a721948-81ac-482b-9666-7c169cfb8fa1",
+      "date": "2026-11-20",
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "flock-funding-blog",
@@ -1046,13 +1029,13 @@
       "lastVerified": "2026-09-04"
     },
     {
-      "id": "dft-poles",
+      "id": "postjournal-dft-2026",
       "kind": "independent",
-      "title": "DFT Communications statement: Flock cameras placed on its poles without consent",
-      "publisher": "DFT Communications",
-      "url": "https://dftcommunications.com/companynews/dft-communications-statement-regarding-flock-cameras/",
-      "date": "2026",
-      "lastVerified": "2026-09-04"
+      "title": "DFT distances from Flock cameras; DA defends use (quotes DFT Communications’ statement to its customers: it has not allowed Flock cameras on its poles, and any installed there were put up without its consent or knowledge)",
+      "publisher": "The Post-Journal (M.J. Stafford)",
+      "url": "https://www.post-journal.com/news/top-stories/2026/09/dft-distances-from-flock-cameras-da-defends-use/",
+      "date": "2026-09-05",
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "usaspending-flock",
@@ -1147,7 +1130,7 @@
     {
       "id": "fox4-dallas-2026",
       "kind": "independent",
-      "title": "DPD and Flock agree to keep state-funding cameras active for a while longer (320 cameras set to be unplugged will remain active for 90 days)",
+      "title": "DPD and Flock agree to keep state-funding cameras active for a while longer (the grant-funded cameras, 320 by FOX 4’s count and 321 in other reports, will remain active for 90 days)",
       "publisher": "Fox 4 Dallas-Fort Worth",
       "url": "https://www.fox4news.com/news/dpd-chief-flock",
       "date": "2026-09-30",
@@ -1358,7 +1341,7 @@
       "publisher": "Lexington-Fayette Urban County Government",
       "url": "https://www.lexingtonky.gov/government/departments-programs/public-safety/police/license-plate-readers",
       "date": "2026",
-      "lastVerified": "2026-10-09"
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "lexington-lpr-locations",
@@ -1525,11 +1508,20 @@
     {
       "id": "cincinnati-cfs",
       "kind": "government",
-      "title": "Police calls for service (incident type LPR)",
+      "title": "Police calls for service (incident type LPR; read Sept. 18, 2026, and since withdrawn by the city)",
       "publisher": "City of Cincinnati open data",
       "url": "https://data.cincinnati-oh.gov/resource/gexm-h6bt.json",
       "date": "2026-09-18",
       "lastVerified": "2026-09-18"
+    },
+    {
+      "id": "cincinnati-cfs-2026",
+      "kind": "government",
+      "title": "Cincinnati Police Calls for Service (the dataset that replaced it: dispatch records from Jan. 1, 2023, with no LPR call type)",
+      "publisher": "City of Cincinnati open data",
+      "url": "https://data.cincinnati-oh.gov/safety/Cincinnati-Police-Calls-for-Service/y8vb-stgi",
+      "date": "2026-11-29",
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "minneapolis-911",
@@ -1537,8 +1529,8 @@
       "title": "Incidents reported to 911 (initial problem: License Plate Reader)",
       "publisher": "City of Minneapolis open data",
       "url": "https://opendata.minneapolismn.gov/datasets/cityoflakes::incidents-reported-911/about",
-      "date": "2026-09-18",
-      "lastVerified": "2026-09-18"
+      "date": "2026-11-29",
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "wfsb-ct-2026",
@@ -1691,7 +1683,7 @@
       "publisher": "Flock Safety blog (Chris Castaldo)",
       "url": "https://www.flocksafety.com/blog/flock-security-testing-2026-what-the-bishop-fox-penetration-test-found",
       "date": "2026-09-22",
-      "lastVerified": "2026-10-16"
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "senate-judiciary-flock-2026",
@@ -1735,8 +1727,359 @@
       "title": "Eyes On Flock (settings and counts gathered from agencies’ Flock transparency portals; counts on this site computed from its data)",
       "publisher": "Eyes On Flock",
       "url": "https://eyesonflock.com/",
-      "date": "2026-10-14",
-      "lastVerified": "2026-10-16"
+      "date": "2026-11-13",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "flock-hawley-letter-2026",
+      "kind": "flock",
+      "title": "Letter from Flock to Sen. Josh Hawley (signed by Dan Haley, Flock’s chief legal officer: statewide and nationwide network searches must be exact full-plate matches)",
+      "publisher": "Flock Safety via the office of Sen. Josh Hawley",
+      "url": "https://www.hawley.senate.gov/wp-content/uploads/2026/09/Letter-from-Flock-to-Senator-Hawley-09.08.2026.pdf",
+      "date": "2026-09-08",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "flock-wv-letter-2026",
+      "kind": "flock",
+      "title": "Response to the West Virginia House of Delegates (signed by Dan Haley: about 50 percent of customers in eligible jurisdictions in the nationwide network as of October 2026)",
+      "publisher": "Flock Safety via Just the News",
+      "url": "https://justthenews.com/sites/default/files/2026-10/2026-10-09%20Response%20to%20WV%20Legislature%20.pdf",
+      "date": "2026-10-09",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "flock-secure-2026",
+      "kind": "flock",
+      "title": "What Makes a Public Safety Platform Secure?",
+      "publisher": "Flock Safety blog",
+      "url": "https://www.flocksafety.com/blog/what-makes-a-public-safety-platform-secure",
+      "date": "2026-06-10",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "flock-advisories-2026",
+      "kind": "flock",
+      "title": "Security Advisories (four advisories published Oct. 12 and Nov. 10, 2026, for flaws Flock says were fixed and not exploited)",
+      "publisher": "Flock Safety",
+      "url": "https://www.flocksafety.com/legal/security-advisories",
+      "date": "2026-11-10",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "wfsb-breach-2026",
+      "kind": "independent",
+      "title": "I-Team: Flock warns CT police about a security breach, but records reveal the company knew about it months ago",
+      "publisher": "WFSB (Sam Smink)",
+      "url": "https://www.wfsb.com/2026/09/29/i-team-flock-warns-ct-police-about-security-breach-records-reveal-company-knew-about-it-months-ago/",
+      "date": "2026-09-29",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "abc30-fresno-2026",
+      "kind": "independent",
+      "title": "Fresno looks to replace Flock cameras with Axon license plate readers",
+      "publisher": "ABC30 Fresno (Grant Johnson)",
+      "url": "https://abc30.com/post/fresno-looks-replace-flock-cameras-axon-license-plate-readers/20093177/",
+      "date": "2026-11-28",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "porter-5th-2026",
+      "kind": "court",
+      "title": "United States v. Porter, No. 25-60163 (the use of a plate-reader system “did not constitute a search, so no warrant was required”)",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60163-CR0.pdf",
+      "date": "2026-03-17",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "norfolk-4th-2026",
+      "kind": "court",
+      "title": "Schmidt v. City of Norfolk, No. 26-1227, docket (tentatively calendared for argument in the Jan. 26 to 29, 2027, session)",
+      "publisher": "U.S. Court of Appeals for the Fourth Circuit via CourtListener",
+      "url": "https://www.courtlistener.com/docket/72357963/lee-schmidt-v-city-of-norfolk/",
+      "date": "2026-10-26",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "kyle-order-2026",
+      "kind": "court",
+      "title": "United States v. Kyle, No. 26-CR-00189-SEH, Opinion and Order granting the motion to suppress (Judge Sara E. Hill)",
+      "publisher": "U.S. District Court for the Northern District of Oklahoma via CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.oknd.76981/gov.uscourts.oknd.76981.62.0.pdf",
+      "date": "2026-10-01",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "kyle-docket-2026",
+      "kind": "court",
+      "title": "United States v. Kyle, docket (the government’s notice of interlocutory appeal, Oct. 30, 2026; 10th Cir. No. 26-5146)",
+      "publisher": "U.S. District Court for the Northern District of Oklahoma via CourtListener",
+      "url": "https://www.courtlistener.com/docket/73367335/united-states-v-kyle/",
+      "date": "2026-10-30",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "flock-cyber-2026",
+      "kind": "flock",
+      "title": "Flock Safety Cybersecurity: How We Protect Customer Data (Chris Castaldo, Flock’s chief information security officer: “Flock has never used Android Things, in any product”)",
+      "publisher": "Flock Safety blog",
+      "url": "https://www.flocksafety.com/blog/flock-safety-cybersecurity-how-we-protect-customer-community-data",
+      "date": "2026-03-27",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "flock-reads-2026",
+      "kind": "flock",
+      "title": "Not All License Plate Readers Are Equal: What Happens Next (“The network processes more than 20 billion vehicle reads each month across 49 states”)",
+      "publisher": "Flock Safety blog",
+      "url": "https://www.flocksafety.com/blog/not-all-license-plate-readers-are-equal-when-plate-data-fails-how-do-investigations-continue",
+      "date": "2026-02-06",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ij-senate-2026",
+      "kind": "independent",
+      "title": "Written testimony of Alasdair Whitney, legislative counsel, Institute for Justice (“IJ’s Database of ALPR Abuse now catalogs more than 240 incidents nationwide”)",
+      "publisher": "Institute for Justice (testimony to the Senate Subcommittee on Crime and Counterterrorism)",
+      "url": "https://www.judiciary.senate.gov/imo/media/doc/b54507b1-a8f4-8ea9-424e-097b9a9a8700/2026-09-23-PM_Testimony_Whitney_fa282c6f-89eb-4fbf-b7c2-e3290f0a1ebe.pdf",
+      "date": "2026-09-23",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "wpr-greenbay-2026",
+      "kind": "independent",
+      "title": "Green Bay police audit Flock data, suspend sharing in response to privacy concern",
+      "publisher": "WPR",
+      "url": "https://www.wpr.org/news/green-bay-police-audit-flock-data-suspend-sharing-privacy-concern",
+      "date": "2026-08-20",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "fox11-greenbay-2026",
+      "kind": "independent",
+      "title": "Green Bay police unveil newly drafted ALPR policy amid Flock camera privacy debate (retention cut from 30 days to seven)",
+      "publisher": "FOX 11 (Ashley Kaster and Emily Matesic)",
+      "url": "https://fox11online.com/news/local/green-bay-police-to-unveil-newly-drafted-alpr-policy-amid-flock-camera-privacy-debate-automated-license-plate-reader-debate-contract-technology-crime-public-safety-surveillance",
+      "date": "2026-09-14",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ctmirror-windsor-2026",
+      "kind": "independent",
+      "title": "How opposition to Flock cameras took flight in CT (Windsor’s cameras “began coming down in September”)",
+      "publisher": "CT Mirror (Mark Pazniokas)",
+      "url": "https://ctmirror.org/2026/10/09/ct-flock-cameras-south-windsor-milford/",
+      "date": "2026-10-09",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "eff-sturdivant-2026",
+      "kind": "independent",
+      "title": "We’re Asking an Appeals Court to Require a Warrant for ALPR Searches (United States v. Sturdivant, Sixth Circuit)",
+      "publisher": "Electronic Frontier Foundation (Andrew Crocker)",
+      "url": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches",
+      "date": "2026-11-09",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "texastribune-grants-bill-2026",
+      "kind": "independent",
+      "title": "Lawmakers propose banning Flock camera grants by Texas agency (940 cameras installed for the Department of Public Safety; the grants’ return “appears unlikely” under the governor-elect)",
+      "publisher": "The Texas Tribune (Ayden Runnels)",
+      "url": "https://www.texastribune.org/2026/11/12/texas-flock-cameras-funding-bill-2027-legislature/",
+      "date": "2026-11-12",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "texas-comptroller-2026",
+      "kind": "government",
+      "title": "No Spy Cameras: Comptroller Huffines Signs Executive Order Banning Grant Money for Flock Cameras and License Plate Trackers",
+      "publisher": "Texas Comptroller of Public Accounts",
+      "url": "https://comptroller.texas.gov/about/media-center/news/20261013-no-spy-cameras-comptroller-huffines-announces-ban-on-grant-money-for-flock-cameras-and-license-plate-trackers-1791927171257",
+      "date": "2026-10-13",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hr10691-2026",
+      "kind": "government",
+      "title": "H.R. 10691, Ban Flock Act (introduced by Rep. Alexandria Ocasio-Cortez)",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr10691ih",
+      "date": "2026-10-01",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "s5692-2026",
+      "kind": "government",
+      "title": "S. 5692, Ban Flock Act (introduced by Sen. Bernie Sanders with Sen. Jeff Merkley)",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5692is",
+      "date": "2026-11-09",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "nbcdfw-dallas-2026",
+      "kind": "independent",
+      "title": "Dallas police limit who can access Flock camera data",
+      "publisher": "NBC 5 Dallas-Fort Worth (David Goins and Candace Sweat)",
+      "url": "https://www.nbcdfw.com/news/local/dallas-limits-who-can-access-flock-camera-data-amid-privacy-concerns/4074145/",
+      "date": "2026-09-08",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "peoplenews-dallas-2026",
+      "kind": "independent",
+      "title": "Flock Cameras: How Many Are in Dallas, UP, HP?",
+      "publisher": "People Newspapers",
+      "url": "https://www.peoplenewspapers.com/news/2026/11/flock-cameras-how-many-are-in-dallas-up-hp/",
+      "date": "2026-11-10",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "elpasomatters-sept-2026",
+      "kind": "independent",
+      "title": "El Paso to cover Flock cameras if company won’t remove",
+      "publisher": "El Paso Matters (Elida S. Perez)",
+      "url": "https://elpasomatters.org/2026/09/15/el-paso-flock-cameras-covered-if-not-removed-greg-abbott/",
+      "date": "2026-09-15",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "elpasomatters-oct-2026",
+      "kind": "independent",
+      "title": "City of El Paso limits Flock cameras, increases Animal Services fees",
+      "publisher": "El Paso Matters",
+      "url": "https://elpasomatters.org/2026/10/16/el-paso-news-animal-services-pet-adoption-flock-cameras-police-eppd/",
+      "date": "2026-10-16",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "metronews-huntington-2026",
+      "kind": "independent",
+      "title": "Huntington leaders approve guardrails to Flock cameras during contentious council meeting",
+      "publisher": "WV MetroNews",
+      "url": "https://wvmetronews.com/2026/09/14/huntington-leaders-approve-guardrails-to-flock-cameras-during-contentious-council-meeting/",
+      "date": "2026-09-14",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "wjar-ri-2026",
+      "kind": "independent",
+      "title": "Gov. McKee, state police share policy guideline for use of automatic license plate readers (the pause on new State Police cameras is extended)",
+      "publisher": "WJAR NBC 10 (Maddie Heimsch)",
+      "url": "https://turnto10.com/news/local/rhode-islands-moratorium-on-flock-cameras-set-to-end-oct-19-2026",
+      "date": "2026-10-19",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "npr-flock-2026",
+      "kind": "independent",
+      "title": "Why some cities are canceling Flock license plate reader contracts",
+      "publisher": "NPR (Jude Joffe-Block)",
+      "url": "https://www.npr.org/2026/02/17/nx-s1-5612825/flock-contracts-canceled-immigration-survillance-concerns",
+      "date": "2026-02-17",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ars-flock-2026",
+      "kind": "independent",
+      "title": "Cities terminate Flock contracts at record pace in August",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/08/cities-terminate-flock-contracts-at-record-pace-in-august/",
+      "date": "2026-08-28",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "aclu-hearing-2026",
+      "kind": "independent",
+      "title": "ACLU Privacy Expert to Testify at Bipartisan Senate Hearing on Flock and Other Automatic License Plate Readers",
+      "publisher": "American Civil Liberties Union",
+      "url": "https://www.aclu.org/press-releases/aclu-privacy-expert-to-testify-at-bipartisan-senate-hearing-on-flock-and-other-automatic-license-plate-readers",
+      "date": "2026-09-22",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "wtvr-henrico-2026",
+      "kind": "independent",
+      "title": "Henrico removes more than 120 Flock cameras after company misses deadline",
+      "publisher": "WTVR CBS 6",
+      "url": "https://www.wtvr.com/news/local-news/henrico-county/henrico-removes-flock-cameras-nov-2-2026",
+      "date": "2026-11-02",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "texastribune-leaguecity-2026",
+      "kind": "independent",
+      "title": "League City voters reject Flock cameras",
+      "publisher": "The Texas Tribune (Ayden Runnels)",
+      "url": "https://www.texastribune.org/2026/11/03/texas-flock-cameras-league-city-results-2026-elections/",
+      "date": "2026-11-03",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hpm-leaguecity-2026",
+      "kind": "independent",
+      "title": "League City covers more than 50 Flock cameras after election results",
+      "publisher": "Houston Public Media (Julianna Washburn)",
+      "url": "https://www.houstonpublicmedia.org/articles/galveston-county/2026/11/05/566420/league-city-covers-more-than-50-flock-cameras-after-election-results/",
+      "date": "2026-11-05",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "kpbs-sd-2026",
+      "kind": "independent",
+      "title": "San Diego City Council votes unanimously to end use of Flock",
+      "publisher": "KPBS (City News Service)",
+      "url": "https://www.kpbs.org/news/public-safety/2026/11/16/san-diego-city-council-could-cancel-flock-contract-following-alleged-sdpd-misuse",
+      "date": "2026-11-16",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ucsdguardian-sd-2026",
+      "kind": "independent",
+      "title": "San Diego City Council votes to end Flock Safety contract (Flock confirmed all its cameras in the city deactivated)",
+      "publisher": "The UCSD Guardian",
+      "url": "https://ucsdguardian.org/2026/11/23/san-diego-city-council-votes-to-end-flock-safety-contract/",
+      "date": "2026-11-23",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "14news-evansville-2026",
+      "kind": "independent",
+      "title": "Evansville Board of Public Safety renews Flock contract for 1 year as opponents voice frustration",
+      "publisher": "14 News (WFIE)",
+      "url": "https://www.14news.com/2026/11/19/evansville-board-public-safety-renews-flock-contract-1-year-opponents-voice-frustration/",
+      "date": "2026-11-19",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ct-pa-26-14",
+      "kind": "government",
+      "title": "Public Act No. 26-14, An Act Concerning Democracy and Government Accountability and the Use and Retention of Data Derived from Automated License Plate Reader Systems (a 21-day limit from Oct. 1, 2026)",
+      "publisher": "Connecticut General Assembly",
+      "url": "https://prdext3.cga.ct.gov/2026/act/pa/pdf/2026PA-00014-R00SB-00397-PA.pdf",
+      "date": "2026-05-04",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ij-explainer-2026",
+      "kind": "independent",
+      "title": "ALPRs and Vehicle Theft: An Explainer of “Working Paper: Automated License Plate Readers, Vehicle Theft, and Clearance”",
+      "publisher": "Institute for Justice (Matthew West)",
+      "url": "https://ij.org/wp-content/uploads/2026/09/ALPR-and-crime-study-external-explainer-V7.pdf",
+      "date": "2026-09-17",
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "laist-lapd-2026",
+      "kind": "independent",
+      "title": "LA City Council allows LAPD Axon automated license plate reader pilot program to move ahead",
+      "publisher": "LAist (Libby Rainey)",
+      "url": "https://laist.com/news/politics/la-city-council-allows-lapd-axon-automated-license-plate-reader-pilot-program",
+      "date": "2026-10-27",
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "derby-2023",

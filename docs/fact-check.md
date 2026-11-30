@@ -4,7 +4,8 @@ Every figure the home story and the rebuilt pages rely on, with where it appears
 last checked. Source ids refer to `src/content/sources.json`. Figures computed from data in this repository say
 which file and script produce them.
 
-Checked 8 October 2026 unless noted.
+Checked 8 October 2026 unless noted. The computed figures are from the 29 November 2026 snapshot, and the rows the
+eighth review changed were checked on 29 November 2026.
 
 ## The story, number by number
 
@@ -16,18 +17,18 @@ In reading order. "Computed" means produced by `scripts/story/build.mjs` from th
 
 | Claim | Figure | Source | Where |
 |---|---|---|---|
-| Volunteers have mapped more than 115,000 Flock cameras | 115,437 | computed | `mappedFlock` |
-| Flock says its cameras make more than 20 billion scans a month | 20 billion | `nbc-flock-2025` | quotes Flock's website ("over 20 billion scans a month") |
+| Volunteers have mapped more than 117,000 Flock cameras | 117,434 | computed | `mappedFlock` |
+| Flock says its network processes more than 20 billion vehicle reads a month | 20 billion | `flock-reads-2026` | Flock blog, Feb. 6, 2026: "The network processes more than 20 billion vehicle reads each month across 49 states"; Flock's home page no longer gives the figure (checked 29 November 2026) |
 | Flock is an Atlanta company | | `wikipedia-flock` | infobox; The Texas Tribune also writes "Atlanta-based Flock Safety" (`texastribune-2026`) |
 | DeFlock is an anti-surveillance group that tracks the company's cameras | | `texastribune-2026` | "DeFlock, an anti-surveillance group monitoring the company"; EFF calls it an "anti-surveillance mapmaker" ([EFF, February 2025](https://www.eff.org/deeplinks/2025/02/anti-surveillance-mapmaker-refuses-flock-safetys-cease-and-desist-demand)) |
-| Each dot is a mapped reader; 143,929 as of Oct. 8, 2026 | 143,929 | computed | `mappedTotal`; the map draws the 143,575 in the 50 states and D.C., the area its rates cover; the 354 elsewhere, 188 of them Flock's (the `outsideStates` the notes give) and 255 in Puerto Rico, are not drawn, as the map credit says (`meta.json`: `onMap`, `offMap`, `offMapFlock`; `states.json`) |
-| Flock made about four in five | 80 percent | computed | 115,437 / 143,929 |
-| The rest come from companies including Motorola Solutions, Genetec and Axis Communications | 7,509; 3,647; 2,445 | computed | the three largest other makes, `operators.json` |
-| Most common in the South, 41.3 for every 100,000 residents; least common in the Northeast, 11.6 | 41.3; 11.6 (Midwest 39.0, West 33.3) | computed | `regions`, Census regions |
-| None mapped in 883 counties, home to about 4 percent of Americans; Iowa, South Dakota, Kentucky and Montana have the most such counties | 883 of 3,144; 3.9 percent; 64 of 99, 55 of 66, 51 of 120, 46 of 56 | computed | `countiesNone`; `countiesNoneTop` |
-| Georgia has the most per resident: 82.7 per 100,000, 2.4 times the national rate | 82.7; 2.4 | computed | `topState`; 82.7 / 33.9 |
+| Each dot is a mapped reader; 147,385 as of Nov. 29, 2026 | 147,385 | computed | `mappedTotal`; the map draws the 146,999 in the 50 states and D.C., the area its rates cover; the 386 elsewhere, 213 of them Flock's (the `outsideStates` the notes give) and 286 in Puerto Rico, are not drawn, as the map credit says (`meta.json`: `onMap`, `offMap`, `offMapFlock`; `states.json`) |
+| Flock made about four in five | 80 percent | computed | 117,434 / 147,385 |
+| The rest come from companies including Motorola Solutions, Genetec and Axis Communications | 7,959; 3,988; 2,552 | computed | the three largest other makes, `operators.json` |
+| Most common in the South, 41.6 for every 100,000 residents; least common in the Northeast, 11.7 | 41.6; 11.7 (Midwest 39.6, West 34.0) | computed | `regions`, Census regions |
+| None mapped in 880 counties, home to about 4 percent of Americans; Iowa, South Dakota, Kentucky and Montana have the most such counties | 880 of 3,144; 3.9 percent; 63 of 99, 54 of 66, 51 of 120, 45 of 56 | computed | `countiesNone`; `countiesNoneTop` |
+| Georgia has the most per resident: 84.7 per 100,000, 2.5 times the national rate | 84.7; 2.5 | computed | `topState`; 84.7 / 34.3 |
 | Georgia is where Flock is based | | `wikipedia-flock` | infobox |
-| Fulton County: 1,269 Flock cameras, about 116 per 100,000, highest of any county with a million or more people | 1,269; 116.4 | computed | `topBigCounty`; the map's label for the county gives the same count of Flock cameras |
+| Fulton County: 1,319 Flock cameras, about 120 per 100,000, highest of any county with a million or more people | 1,319; 120.0 | computed | `topBigCounty`; the map's label for the county gives the same count of Flock cameras |
 | Fulton County includes most of Atlanta | | `census-boundaries-2024` | the city's boundary lies in Fulton and DeKalb counties, mostly Fulton |
 
 ### What the map shows
@@ -36,7 +37,7 @@ In reading order. "Computed" means produced by `scripts/story/build.mjs` from th
 |---|---|---|---|
 | Oakland: 518 Flock cameras mapped inside the city line | 518 | computed | `completeness.json` |
 | The Police Department reported 290 of its own | 290 | `oakland-pac-2026` | 2025 annual report, p. 7: "A total of 290 ALPR cameras were funded and deployed throughout the City of Oakland" |
-| 380 of the mapped cameras are tagged as run by the California Highway Patrol | 380 | computed | `oaklandChp` |
+| 375 of the mapped cameras are tagged as run by the California Highway Patrol | 375 | computed | `oaklandChp` |
 | Published counts in the completeness chart | see the table under "Mapped against published counts" | | |
 
 ### Where the cameras are
@@ -44,19 +45,20 @@ In reading order. "Computed" means produced by `scripts/story/build.mjs` from th
 | Claim | Figure | Source | Where |
 |---|---|---|---|
 | Flock says it operates in more than 6,000 communities in 49 states | 6,000; 49 | `wikipedia-flock` | attributed to Flock, July 2026 |
-| 115,249 mapped Flock cameras in the 50 states and D.C., about 34 per 100,000 | 115,249; 33.9 | computed | `usFlock`, `usRate` |
-| California and Texas have the most | 16,919; 15,839 | computed | `mostStates` |
-| Per resident: Georgia, then Ohio, Texas, Indiana, Alabama | 82.7; 52.8; 50.6; 49.1; 48.4 | computed | `states.json` |
-| New Hampshire has the fewest per resident: 16 cameras, 1.1 per 100,000 | 16; 1.1 | computed | `bottomStates` |
-| The national total also counts 188 Flock cameras outside the states, most in Puerto Rico | 188 | computed | `outsideStates`; 126 of them in Puerto Rico |
+| 117,221 mapped Flock cameras in the 50 states and D.C., about 34 per 100,000 | 117,221; 34.3 | computed | `usFlock`, `usRate` |
+| California and Texas have the most | 17,480; 16,057 | computed | `mostStates` |
+| Per resident: Georgia, then Ohio, Texas, Alabama, Indiana | 84.7; 53.1; 50.6; 50.0; 49.5 | computed | `states.json`; Alabama passed Indiana in the 29 November snapshot, and the sentence follows |
+| The Pew Research Center counted 109,577 Flock cameras on OpenStreetMap as of Sept. 17, 2026, and found the same three states highest per resident | 109,577 | `pew-flock-2026` | "Pew Research Center analysis of 109,577 Flock ALPR nodes from OpenStreetMap, accessed Sept. 17, 2026"; "The states with the most cameras per 100,000 people are Georgia, Ohio and Texas, followed closely by Indiana and Alabama" (Nov. 9, 2026) |
+| New Hampshire has the fewest per resident: 12 cameras, 0.8 per 100,000 | 12; 0.8 | computed | `bottomStates` |
+| The national total also counts 213 Flock cameras outside the states, most in Puerto Rico | 213 | computed | `outsideStates`; 153 of them in Puerto Rico |
 
 ### Who runs the cameras
 
 | Claim | Figure | Source | Where |
 |---|---|---|---|
-| An operator is recorded for 16,500 mapped Flock cameras, 14 percent | 16,500; 14 percent | computed | `operatorsNamed` |
-| Of those, 62 percent police or sheriffs, 20 percent retailers and shopping centers | 10,222; 3,237 | computed | `operatorsPolice`, `operatorsRetail` |
-| Lowe's 1,767; Home Depot 1,162 | | computed | `topOperators`, with spelling variants grouped (`canonical` in `data/story/operator-classes.json`) |
+| An operator is recorded for 16,317 mapped Flock cameras, 14 percent | 16,317; 14 percent | computed | `operatorsNamed` |
+| Of those, 61 percent police or sheriffs, 20 percent retailers and shopping centers | 10,023; 3,298 | computed | `operatorsPolice`, `operatorsRetail` |
+| Lowe's 1,786; Home Depot 1,197 | | computed | `topOperators`, with spelling variants grouped (`canonical` in `data/story/operator-classes.json`) |
 | Shareholder proposals asked both to report on privacy risks; both boards recommended voting no | | `prospect-retail-2026` | |
 | The proposals won 8.9 percent of the votes cast at Home Depot (May 21) and 9.1 percent at Lowe's (May 29) | 62,948,880 for, 645,876,261 against; 38,182,128 for, 380,809,009 against | `homedepot-8k-2026`; `lowes-8k-2026` | Form 8-K vote tables; percent of for plus against, the "votes cast" both proxies use; abstentions and broker non-votes excluded |
 
@@ -86,6 +88,7 @@ In reading order. "Computed" means produced by `scripts/story/build.mjs` from th
 | On Aug. 13, 2026, Flock made seven days its default for new customers, down from 30; existing customers keep theirs | 7; 30 | `flock-guardrails-2026` | "updating our recommendation and default to a 7-day retention … Existing customers will keep their current, democratically approved retention periods" |
 | Virginia requires deletion after 21 days unless the data is needed for an investigation | 21 | `va-code-2-2-5517` | subsection E: "System data shall be purged after 21 days of the date of its capture" |
 | Washington requires deletion after 21 days unless needed as evidence | 21 | `wa-sb6002-2026` | SB 6002, signed March 30, 2026 |
+| Connecticut, since Oct. 1, 2026, the same | 21 | `ct-pa-26-14` | Public Act 26-14, approved May 4, 2026, Sec. 7 (b)(2)(A): "On and after October 1, 2026 … shall not be retained for a period in excess of twenty-one days," with exceptions for warrants and evidence (checked 29 November 2026) |
 | California limits its Highway Patrol to 60 days | 60 | `ca-sb34` | Legislative Counsel's Digest, para. 1, summarizing existing law (Vehicle Code 2413) |
 | Evidence Mode keeps data tied to an investigation with no published limit | | `aclu-guardrails` | |
 
@@ -94,6 +97,8 @@ In reading order. "Computed" means produced by `scripts/story/build.mjs` from th
 | Claim | Figure | Source | Where |
 |---|---|---|---|
 | About 75 percent of law enforcement customers had joined the national lookup, Flock told Congress in August 2025 | 75 percent | `wyden-ftc-2025` | letter p. 1: "Flock informed Congress this August that approximately 75% …" |
+| About half of customers in the states where it is offered had joined by October 2026, Flock told West Virginia legislators | 50 percent | `flock-wv-letter-2026` | Oct. 9, 2026, signed by Dan Haley, chief legal officer, p. 3: "Approximately 50% of customers in eligible jurisdictions are opted into the nationwide network as of October 2026"; California, where state law restricts sharing, is excluded (checked 29 November 2026) |
+| The national lookup takes only searches for a full plate | | `flock-hawley-letter-2026` | Sept. 8, 2026, to Sen. Hawley: in the statewide and nationwide networks, "Permitted searches must be exact full-plate matches only—not partial plates, vehicle descriptions, or location sweeps"; the Oct. 9 letter: "enabling authorized users with a full plate number" |
 | May 9, 2025: a week of reads from 17,684 cameras in 1,295 networks, then a month from 83,345 cameras in 6,809 networks; both logged the same reason | | `eff-texas-2025` | EFF's reproduction of the audit log; 404 Media reported the second search (`404-texas-2025`) |
 | The three accounts: the sheriff (to 404 Media), Flock, and the records | | `eff-texas-2025`; `404-texas-2025` | the sheriff's quotation as cited by EFF |
 | In 12 million searches, about one in five gave a generic reason | 12 million; one in five | `eff-protesters-2025` | "approximately 20 percent" |
@@ -128,8 +133,9 @@ In reading order. "Computed" means produced by `scripts/story/build.mjs` from th
 | Weighted by population, or every agency-month counted equally: no change distinguishable from zero | +4.1 [−5.0, +14.1]; +4.4 [−3.4, +13.0] | `mourtgos-adams-2026` | Table S7 |
 | The main estimate describes where the thefts are, not a uniform effect | | `mourtgos-adams-2026` | robustness discussion after Table 3 |
 | The Institute for Justice, a libertarian law firm, made the weighting point in September | | `reason-flock-study-2026` | Sept. 18, 2026 |
+| The institute also pointed to the paper's supplementary tables, which show thefts in the adopting agencies already falling, compared with the others, in the four months before the cameras went live | | `ij-explainer-2026` | Matthew West, Sept. 17, 2026: "vehicle thefts in agencies that deployed ALPRs were already declining in the four months before deployment compared to agencies that did not deploy ALPRs, and the estimated differences in those months were statistically significant" (Table S1); checked 29 November 2026 |
 | It sued Norfolk, Va., over its Flock cameras | | `ij-norfolk` | |
-| Not published in a peer-reviewed journal | | `mourtgos-adams-2026` | a CrimRxiv working paper, posted Aug. 16, 2026 |
+| As of Nov. 29, 2026, not published in a peer-reviewed journal | | `mourtgos-adams-2026` | a CrimRxiv working paper, posted Aug. 16, 2026; Crossref lists only that record for the title (searched 29 November 2026) |
 
 ### When an alert is wrong
 
@@ -164,15 +170,105 @@ In reading order. "Computed" means produced by `scripts/story/build.mjs` from th
 |---|---|---|---|
 | The governor paused state funding in August | Aug. 27, 2026 | `texastribune-abbott-2026` | |
 | The Texas Tribune counted at least 14 cities and counties that had switched off more than 900 cameras | 14; 900 | `texastribune-unplugged-2026` | Sept. 24, 2026; attributed, since the count includes Dallas (next row) |
-| Dallas, which had said it would switch off the cameras paid for with state grants, said on Sept. 30 that they would stay on for at least 90 days; The Texas Tribune reported that Flock had paused the city's payments for them | 321 of 684 | `govtech-dallas-2026`; `texastribune-dps-2026`; `fox4-dallas-2026`; `texastribune-reprieve-2026` | Sept. 1 (a Tuesday): police said they would shut down 321 state-funded cameras; Fox 4, Sept. 15: they "will remain in operation until September 25"; Fox 4, Sept. 30: cameras "that were set to be unplugged will remain active" for 90 days after "Wednesday's meeting"; The Dallas Morning News, Oct. 1: "will instead remain online for at least another 90 days"; the Tribune, Oct. 2: Flock "paused certain agencies' payments for the devices for 90 days". Only the Tribune's Sept. 24 story says Dallas "shuttered" them |
+| Dallas, which had said it would switch off the cameras paid for with state grants, said on Sept. 30 that they would stay on for at least 90 days; The Texas Tribune reported that Flock had paused the city's payments for them | 321 of 684 | `govtech-dallas-2026`; `texastribune-dps-2026`; `fox4-dallas-2026`; `texastribune-reprieve-2026` | Sept. 1 (a Tuesday): police said they would shut down 321 state-funded cameras; Fox 4, Sept. 15: they "will remain in operation until September 25"; Fox 4, Sept. 30: cameras "that were set to be unplugged will remain active" for 90 days after "Wednesday's meeting"; The Dallas Morning News, Oct. 1: "will instead remain online for at least another 90 days"; the Tribune, Oct. 2: Flock "paused certain agencies' payments for the devices for 90 days". Only the Tribune's Sept. 24 story says Dallas "shuttered" them. Added 29 November 2026: the Tribune, Nov. 12, that Flock offered the reprieve "with the hope that funding would be restored post-election" (`texastribune-grants-bill-2026`) |
+| In October, the state comptroller barred his office's grants from paying for plate readers | Oct. 13, 2026 | `texas-comptroller-2026` | "signed an executive order … banning the use of state grant money to buy or contract for Flock cameras, automated license plate readers"; "all future grants administered by the Texas Comptroller of Public Accounts" |
+| After Gina Hinojosa, who campaigned against the cameras, defeated Gov. Greg Abbott in November, the Tribune reported that the grants' return "appears unlikely"; Democratic state senators have filed a bill to end them | | `texastribune-grants-bill-2026` | Nov. 12, 2026: "with the imminent arrival of Gov.-elect Gina Hinojosa — who made opposition to Flock cameras a part of her campaign against Abbott — return of the grants appears unlikely"; Sen. Carol Alvarado's bill, with Sens. Gutierrez, Menéndez and Rehmet, Democrats, as co-authors; Texas Legislature Online lists it as SB 232, filed Nov. 9, 2026 |
+| In Congress, members of both parties introduced bills against the cameras, among them a Ban Flock Act in the House in October and in the Senate in November that would bar federal money for plate readers; none had left committee | | `hr10691-2026`; `s5692-2026` | bill texts: "to prohibit the use of Federal funds to purchase automatic license plate readers"; H.R. 10691, Ocasio-Cortez, Oct. 1; S. 5692, Sanders with Merkley, Nov. 9. The Government Publishing Office's bill-status records through Nov. 20 list seven bills with Flock or plate readers in their titles, by members of both parties (Massie, Krishnamoorthi, Ocasio-Cortez, Tlaib, Harrigan, Sykes, Sanders), each still referred to committee |
 | Finding Flock, an independent project that says it writes "in a neutral, data-journalism voice," lists 45 decisions to cancel, pause, deactivate, reject or not renew, August 2025 to September 2026; not complete | 23, 11, 6, 4, 1 | `findingflock-about`; `findingflock-cancellations` | "an independent, continuously updated record of automated license plate readers"; "This list is not exhaustive" |
-| A Flock spokesperson said in August that new city partnerships had outpaced nonrenewals "by approximately seven to one" so far this year | | `kare11-flock-2026` | Aug. 11, 2026: "So far in 2026, new city partnerships have outpaced nonrenewals by approximately seven to one"; no counts given. Flock's press-release boilerplate gives no rising count over the period ("more than 6,000 communities" from August 2025; "more than 12,000 customers" in 2026, the same three figures summed) |
+| The A.C.L.U. said in September that more than 200 cities had ended contracts with Flock and other plate-reader companies since the start of 2026 | 200 | `aclu-hearing-2026` | Sept. 22, 2026: "Since the beginning of 2026, over 200 cities have terminated their contracts with Flock and other ALPR companies" |
+| A Flock spokesperson said in August that new city partnerships had outpaced nonrenewals "by approximately seven to one" so far that year, and another put it at "approximately 10 to one" later that month | | `kare11-flock-2026`; `ars-flock-2026` | Ars Technica, Aug. 28, 2026, quoting Courtney Terlecki: "So far in 2026, new city partnerships have outpaced nonrenewals by approximately 10 to one"; KARE 11, Aug. 11, 2026: "So far in 2026, new city partnerships have outpaced nonrenewals by approximately seven to one"; no counts given. Flock's press-release boilerplate gives no rising count over the period ("more than 6,000 communities" from August 2025; "more than 12,000 customers" in 2026, the same three figures summed) |
 | Sacra puts annual recurring revenue at about $450 million in October 2025 and $500 million in March 2026, within the period of the 45 decisions | | `sacra-flock` | Sacra's estimates: "$450M … October 2025", "$500M … March 2026" |
-| In the week before Oct. 8, volunteers added at least 706 Flock cameras to the map | 706 | computed | `addedLastWeek`: nodes first mapped since Oct. 1 and not yet edited, a floor |
-| In Windsor, Conn., a mapper deleted 14 of the cameras on Oct. 8, noting each had been removed, "presumably" because the town had canceled its contract; the council voted in July to keep them off | 14 | `osm-windsor-2026`; `patch-windsor-2026` | 12 changesets, 190181808 to 190182106, each noting the camera "has been removed. This is presumably due to the city's cancellation of their contract"; Patch counts 16 cameras |
-| Timeline entries | | each entry's own source | `src/content/timeline-2026.json`; the Texas Department of Public Safety's "at least 940" cameras are attributed to the email a lawmaker shared, as `texastribune-dps-2026` reports it |
+| In the week before Nov. 29, volunteers added at least 554 Flock cameras to the map | 554 | computed | `addedLastWeek`: nodes first mapped since Nov. 22 and not yet edited, a floor |
+| In Windsor, Conn., where the council voted in July to keep the cameras off and they began coming down in September, a mapper deleted 14 of them from the map on Oct. 8, noting each had been removed | 14 | `osm-windsor-2026`; `patch-windsor-2026`; `ctmirror-windsor-2026` | CT Mirror, Oct. 9, 2026: the motion "was rejected on a 5-4 vote, ending Windsor's relationship with Flock. The cameras began coming down in September"; the mapper's "presumably" is no longer needed and was dropped. OpenStreetMap: 12 changesets, 190181808 to 190182106, each noting the camera "has been removed. This is presumably due to the city's cancellation of their contract"; Patch counts 16 cameras |
+| Timeline entries | | each entry's own source | `src/content/timeline-2026.json`; the Texas Department of Public Safety's "at least 940" cameras are attributed to the email a lawmaker shared, as `texastribune-dps-2026` reports it; the Tribune reported on Nov. 12 that 940 were installed (`texastribune-grants-bill-2026`). Nine entries added on 29 November 2026 are listed under the eighth review |
 | Sept. 16: files hackers copied from an in-use camera, "ripped down ... above a roadway," published by Distributed Denial of Secrets; WIRED and 404 Media report that its software detects people | | `ddosecrets-flock-2026`; `wired-flock-camera-2026` | DDoSecrets, "Published on 2026-09-16": "Filesystem images of the partitions on an in-use Flock ALPR camera," with its apps and "recorded media" (checked 16 October 2026) |
 | Sept. 23: a Senate Judiciary subcommittee hearing, "Always Watching: Flock's Nationwide AI Surveillance Network" | | `senate-judiciary-flock-2026` | the committee's hearing page, Wednesday, Sept. 23, 2026, with five witnesses; Gray Television stations reported the hearing that day |
+
+## Corrections, eighth review (29 November 2026)
+
+A review before publication, on three things: the camera map, refreshed to DeFlock's archive as of Nov. 29, 2026,
+with rates on the Census Bureau's Vintage 2025 population estimates; the news from Oct. 16 to Nov. 29, 2026; and
+every source link. Three research passes (the Claims, Components, Data and Journey pages; Deployments, Economics and
+the timeline; the home story and Outcomes) proposed changes with their sources, and each fact was then checked
+against its original on Nov. 29 before it was used: court opinions and dockets, bill texts and status records, the
+letters Flock sent to Sen. Josh Hawley and to the West Virginia House, Flock's own pages, and the news reports
+themselves. Where a pass's wording differed from the original, the original was used (second table). Security
+details stay at a high level: no exploit steps, credentials, keys or camera locations; the site that published
+device locations is not named. The figures that changed with the snapshot are in the third table. The Outcomes page
+keeps its July 17 snapshot; its records were edited and the page rebuilt offline, and every match is unchanged.
+
+| What the pages said | What the record shows | Source |
+|---|---|---|
+| Claim 17, "Police need a warrant to search it": the Norfolk ruling "is on appeal" | Verdict unchanged. Added: the Fifth Circuit held in March 2026 that "the use of an LPR system did not invade any reasonable expectation of privacy and did not constitute a search, so no warrant was required"; the Norfolk appeal was "tentatively calendared for oral argument during the January 26-29, 2027, argument session" (Oct. 26 docket entry); on Oct. 1, 2026, Judge Sara E. Hill in the Northern District of Oklahoma held that a deputy's warrantless search of the plate-reader systems, Flock's among them, which "provided him with more than 50 individual records of Kyle's whereabouts across the country for an entire month," was "a search under the Fourth Amendment," and suppressed the evidence; the government filed an interlocutory appeal on Oct. 30 (10th Cir. No. 26-5146). | `porter-5th-2026`; `norfolk-4th-2026`; `kyle-order-2026`; `kyle-docket-2026` |
+| Claim 18, "Flock has never been hacked": Flock's page on the question "says 'Flock's cloud platform has not been hacked'"; "two critical and seven high-severity flaws, all since fixed" | That page now redirects to Flock's trust center; the quotation is from "What Makes a Public Safety Platform Secure?" (published June 10, 2026). Added: in September 2026, Flock told Connecticut police of a "security incident" in which device data "was unlawfully accessed and exfiltrated from a third-party map service," limited, Flock said, "to device name, location, and device type," after an individual reported "an exposed map access key" in November 2025 (WFSB, Sept. 29); Flock's security advisories of Oct. 12 and Nov. 10, 2026, for flaws found by Flock in hosted services, one with "Read access to other organizations' data, including license plate recognition records" and one exposing "a registrant's name, email, home address and approval status," each "Fixed by Flock," with "Flock is not aware of any exploitation"; and the penetration test's 16 medium findings: "13 have already been fully remediated, 2 are currently partially remediated," and one, Android 8.1 on first-generation Falcons, not remediated. "No breach of Flock's servers" became "No breach of customer data in Flock's cloud." | `flock-secure-2026`; `wfsb-breach-2026`; `flock-advisories-2026`; `flock-bishopfox-2026` |
+| Claim 5, Data stage 10, the Journey's search stop and the home story: description, natural-language and co-traveling searches "across the agency's cameras, its sharing partners, and the national lookup"; 75 percent joined | Searches by description and prompt run across an agency's own cameras and its partners'; in the statewide and national networks, "Permitted searches must be exact full-plate matches only" (Flock to Sen. Hawley, Sept. 8, 2026). The 75 percent (August 2025) now sits beside "Approximately 50% of customers in eligible jurisdictions are opted into the nationwide network as of October 2026" (Flock to the West Virginia House, Oct. 9). | `flock-hawley-letter-2026`; `flock-wv-letter-2026`; `wyden-ftc-2025` |
+| Claim 10, "Drivers can opt out": "No driver-facing opt-out is documented" | Flock's FAQ: "The Flock Safety HOA Safe List is a feature available only to neighborhood customers," "not available to Law Enforcement," and it "does not preclude that same vehicle from being detected and cataloged on other Flock Safety cameras"; residents can "have any footage of your vehicle automatically deleted." The entry now says no way to opt out of police cameras is documented and describes the Safe List. Verdict unchanged. | `flock-faq` |
+| Claim 20, movement profiles; claim 21, cancellations; claim 6, retention; claim 16, federal access | Added the Oklahoma ruling's count of records; Fresno's decision not to renew (Mayor Jerry Dyer, Nov. 6) and its proposed Axon contract with "88 license plate reader cameras" (ABC30, Nov. 28); Connecticut's 21-day limit from Oct. 1, 2026 (also in the home story and the ruler); "Flock says its pilot programs with CBP and HSI have ended" (NPR, Feb. 17, 2026; also on Deployments, where the federal awards were rechecked: still three, $520,050). | `kyle-order-2026`; `abc30-fresno-2026`; `ct-pa-26-14`; `npr-flock-2026` |
+| Data stage 12 and the ruler: "As of Oct. 8, 2026," Flock's Myths and Facts page gives 30 days | Reread on Nov. 29: still "Flock defaults to 30-day data retention"; the Data Privacy page still "Flock recommends a 7-day default." Dates changed to Nov. 29, 2026. | `flock-myths`; `flock-data-privacy` |
+| Components, LTE modem: "the Falcon has no FCC filing of its own" | fccid.io's page for grantee 2BKG8 no longer loads (a fetch on Nov. 29 returned "not found," and direct requests are refused), and the FCC's own database refuses automated requests, so the record could not be reread. The sentence now gives the date it was last read, Sept. 18, 2026, and the source keeps that check date. | `fccid-2bkg8` |
+| Components, system on module: GainSec's "Android Things 8.1" | Flock's chief information security officer: "Flock has never used Android Things, in any product" (March 27, 2026). Both are given. | `flock-cyber-2026`; `gainsec-whitepaper-2025` |
+| Economics, utility poles: "One telecom company stated that cameras were attached to its poles without its knowledge" | DFT Communications' statement page no longer loads. As The Post-Journal quotes it, DFT said: "We have not allowed, nor do we intend to allow, any Flock cameras to be placed on DFT poles. If a Flock camera has been installed on one, it was done so illegally without our consent or knowledge." It did not say any had been attached. The row now says so, citing the newspaper. | `postjournal-dft-2026` |
+| Economics, workforce: a "Traveling Field Technician" posting, travel "up to half the time," $55,000 to $65,000 | That posting is gone (404). A current Field Technician posting (Nov. 20, 2026): "Pay: $55,000 - 65,000/year + Overtime + Stock Options"; it gives travel as "up to 25%" in two places and "up to 50% across your region" in a third, so the row says "travel across a region." | `flock-field-tech-job` |
+| Outcomes, national statements and records not placed | Flock's "20 billion" now cites Flock's own post of Feb. 6, 2026 ("more than 20 billion vehicle reads each month across 49 states"; the home page no longer gives it, and the NBC News source was dropped); the Institute for Justice's database count, "more than 100," is now "more than 240" from its Senate testimony of Sept. 23, 2026; Minneapolis's 208 calls run from Nov. 6, 2025, to June 29, 2026, with none since in data through Nov. 29 (queried here); Cincinnati's dataset was withdrawn (its address returns "not found") and replaced by one beginning Jan. 1, 2023, with no LPR call type (queried here), which the entry now says. | `flock-reads-2026`; `ij-senate-2026`; `minneapolis-911`; `cincinnati-cfs`; `cincinnati-cfs-2026` |
+| Outcomes, agency records | Green Bay: after its audit, "they also stopped sharing their data with any law enforcement agency outside of Brown County" (WPR, Aug. 20), and its revised policy cut retention "from 30 days to seven days" (FOX 11, Sept. 14). Lexington's page, reread: 387 stolen vehicles, 847 people charged, 2,037 charges, 43 plates, 523 warrants, 37 missing persons, 171 firearms and 236 leads (was 371, 822, 1,985, 43, 521, 32 and 166). Windsor's cameras "began coming down in September" (CT Mirror). Los Angeles: the City Council let a three-month, no-cost Axon pilot on streetlights go ahead (LAist, Oct. 27). | `wpr-greenbay-2026`; `fox11-greenbay-2026`; `lexington-lpr`; `ctmirror-windsor-2026`; `laist-lapd-2026` |
+| Outcomes, court records: Sturdivant, "Suppression motion filed" | The motion was denied (N.D. Ohio, June 9, 2025, Opinion and Order, ECF 103), and the case is on appeal in the Sixth Circuit, No. 26-3426, where the A.C.L.U. and EFF filed a brief on Nov. 9, 2026; the offense is robbery. United States v. Kyle was added from the opinion itself. | `eff-sturdivant-2026`; `kyle-order-2026`; `kyle-docket-2026` |
+| Home story and Deployments, Texas: the funding pause, Dallas's 90 days, the Department of Public Safety's "at least 940" | Added the comptroller's order of Oct. 13; the election of Gina Hinojosa and the Tribune's "return of the grants appears unlikely"; SB 232; Dallas's cut in outside access to 202 Texas agencies and end of federal sharing (NBC DFW, Sept. 8) and its grant-funded cameras still on as of Nov. 10 (People Newspapers); El Paso's unanimous vote of Sept. 15 to ask Flock to remove its 150 cameras within 60 days, "by Nov. 14," and removal begun by mid-October (El Paso Matters); "Ultimately, 940 Flock cameras were erected using the funds" (the Tribune, Nov. 12). The Texas figure gained two stops. | `texas-comptroller-2026`; `texastribune-grants-bill-2026`; `nbcdfw-dallas-2026`; `peoplenews-dallas-2026`; `elpasomatters-sept-2026`; `elpasomatters-oct-2026` |
+| Deployments, Huntington and Rhode Island | Huntington: "The Flock contract has not yet been signed" after the council approved rules, 7 to 2, on Sept. 14 (WV MetroNews). Rhode Island: when the governor paused installation in August, "the state police had installed 24 of their 39 contracted cameras," and on Oct. 19 the pause was extended "to allow time to draft legislation" (WJAR). | `metronews-huntington-2026`; `wjar-ri-2026` |
+| Home story, cancellations and growth | Added: "Since the beginning of 2026, over 200 cities have terminated their contracts with Flock and other ALPR companies" (A.C.L.U., Sept. 22) and Flock's later figure, "approximately 10 to one" (Ars Technica, Aug. 28). Finding Flock still lists 45 (updated Oct. 1). | `aclu-hearing-2026`; `ars-flock-2026`; `findingflock-cancellations` |
+| Home story, crime evidence | Added the Institute for Justice's second point, from the paper's Table S1: thefts in adopting agencies "already declining in the four months before deployment"; "has not been published" now carries the date of the check. | `ij-explainer-2026`; `mourtgos-adams-2026` |
+| The 2026 timeline, through Sept. 30 | Added nine entries: Connecticut's law (May 4); El Paso (Sept. 15); Henrico County, Va. (Oct. 6, with "more than 120" cameras taken down by county crews on Oct. 31; WTVR); the Texas comptroller (Oct. 13); Rhode Island (Oct. 19); League City, Texas, where "just under 54% favored removing the cameras" (Nov. 3; the Tribune and Houston Public Media); Fresno (Nov. 6); San Diego, "voted unanimously in favor of ending the city's use of Flock Safety cameras," with Flock confirming deactivation (Nov. 16; KPBS and The UCSD Guardian); and Evansville, Ind., which renewed for one year (Nov. 18; 14 News). | each entry's own source |
+| The state chart's note: "Population estimates for July 1, 2024" | The rates now use July 1, 2025; the note had been missed when the population was switched. | `census-pop-2025` |
+| "This year," "so far this year," "since Aug. 13" | "In 2026," "so far that year," "since Aug. 13, 2026," so the pages read correctly after 2026. | |
+| Sources: FOX 4's 320 Dallas cameras beside 321 elsewhere | FOX 4: "Another 320 were set to be unplugged"; the entry's note now gives both counts. | `fox4-dallas-2026` |
+
+Where the research passes' details differed from the originals:
+
+| The pass said | The original says | Source |
+|---|---|---|
+| Pew's state rates use 2025 population estimates, as its chart credits | Pew's rates match the July 1, 2024 estimates: Georgia's 8,944 cameras give 80.0 per 100,000 with the 2024 population and 79.1 with 2025 (Ohio 50.7 and 50.6; Texas 49.0 and 48.3), computed here. The site compares Pew's ranking, not its rates. | `pew-flock-2026` |
+| Flock raised $500 million at an $8.3 billion valuation in August | Fortune, Aug. 24: Flock "told Fortune in April it had raised $500 million." Not used. | |
+| San Diego ended a contract for about 500 cameras | KPBS gives "at least 500" as the A.C.L.U. lawsuit's count; the timeline gives no number. | `kpbs-sd-2026` |
+| Windsor "canceled" its contract | CT Mirror: the motion "was rejected on a 5-4 vote, ending Windsor's relationship with Flock"; the site says the cameras came down. | `ctmirror-windsor-2026` |
+| The technician posting says travel "up to 25%" | It says both 25 and 50 percent (above). | `flock-field-tech-job` |
+| Nine federal bills, including a Steube bill and Hawley's Stop Flock Abuse Act | The Steube bill's title (FLAFO Act) does not name Flock or plate readers, and no bill number for Hawley's was found in records through Nov. 20; the site names only the two Ban Flock Acts and says "members of both parties." | `hr10691-2026`; `s5692-2026` |
+| Green Bay's WPR report by Beatrice Lawrence | Beatrice Lawrence is credited for a photo; the report's byline was not confirmed, and the entry gives none. | `wpr-greenbay-2026` |
+| Henrico announced on Oct. 6 and terminated effective Oct. 14 | Confirmed: "Henrico announced Oct. 6 that it planned to end its relationship with Flock"; "notified Flock on Oct. 7 that its contract would be terminated effective Oct. 14." | `wtvr-henrico-2026` |
+
+Found during the research and not used: USA Today's analysis of more than 75 million searches (its own pages refused
+requests from here, and only syndicated copies were read); the Charleston Gazette-Mail's paraphrase that Flock's
+case-number rule takes effect Jan. 1 (a paraphrase of testimony); the dismissal of SIREN v. Joseph in Santa Clara
+County Superior Court (Oct. 2), which EFF says it will appeal; York, Maine's and other votes that do not name a
+vendor; Fort Worth's and Palm Springs's outcome counts (cumulative, with the vendor mix not stated); and the Supreme
+Court petition in Porter (No. 26-5121, distributed for the Sept. 28 conference, with no action on the docket by
+Nov. 26).
+
+Links: all 193 links were requested on Nov. 29, 2026, and each source added since then was opened before use.
+151 answered at once; 24 more loaded on a slower second request, through a second reader or with `git ls-remote`;
+14 refused automated requests (403, 429 or no answer) and were last opened on the dates their entries give. Four were dead and are handled above
+(`dft-poles`, `flock-field-tech-job`, `fccid-2bkg8`, `cincinnati-cfs`); the Internet Archive's pages could not be
+reached from here, and its index held a copy of only the job posting (June 6, 2026). The Sources page now says when the links were tested, apart from when each fact was confirmed.
+
+The snapshot refresh (29 November 2026, from 8 October 2026):
+
+| Figure | Was | Now |
+|---|---|---|
+| Mapped plate readers | 143,929 | 147,385 |
+| Mapped Flock cameras | 115,437 | 117,434 |
+| Flock cameras in the 50 states and D.C. | 115,249 | 117,221 |
+| U.S. rate per 100,000 (population: Vintage 2024, now Vintage 2025) | 33.9 | 34.3 |
+| Flock cameras outside the states | 188 | 213 |
+| Georgia: rate, cameras, times the U.S. rate | 82.7, 9,251, 2.4 | 84.7, 9,571, 2.5 |
+| State order after Georgia | Ohio, Texas, Indiana, Alabama | Ohio, Texas, Alabama, Indiana |
+| Fulton County: rate, cameras | 116.4, 1,269 | 120.0, 1,319 |
+| Harris County | 3,717 | 3,790 |
+| Counties with none mapped | 883 | 880 |
+| California; Texas | 16,919; 15,839 | 17,480; 16,057 |
+| New Hampshire | 1.1 (16 cameras) | 0.8 (12 cameras) |
+| Operators named; police; retail | 16,500; 10,222; 3,237 | 16,317; 10,023; 3,298 |
+| Lowe's; Home Depot; California Highway Patrol | 1,767; 1,162; 441 | 1,786; 1,197; 437 |
+| Mapped in Oakland tagged to the Highway Patrol | 380 | 375 |
+| Added in the week before the snapshot | 1,101 (706 Flock), since Oct. 1 | 959 (554 Flock), since Nov. 22 |
+| Houston, mapped; times Dallas | 2,266; 2.5 | 2,296; 2.5 |
 
 ## Corrections, seventh review (16 October 2026)
 
@@ -406,34 +502,35 @@ the tables add up to it.
 
 - **Camera data**: OpenStreetMap plate readers as served by DeFlock's hourly vector-tile archive
   (`deflock-tiles-2026`), read at zoom 9, where every point is kept with its tags. Snapshot: the latest edit in the
-  archive, 8 October 2026. "Mapped" means tagged in OpenStreetMap by volunteers; it is not an official count
+  archive, 29 November 2026 (14:47 UTC). "Mapped" means tagged in OpenStreetMap by volunteers; it is not an official count
   (see the completeness table).
-- **Population**: U.S. Census Bureau Vintage 2024 estimates (`census-pop-2024`), July 1, 2024.
+- **Population**: U.S. Census Bureau Vintage 2025 estimates (`census-pop-2025`; places, `census-places-pop-2025`),
+  July 1, 2025. Until 29 November 2026 the site used Vintage 2024.
 - **Boundaries**: Census 2024 cartographic boundary files, counties and places, 1:500,000 (`census-boundaries-2024`).
   Connecticut uses its planning regions, as the Census Bureau now does.
-- **Rates** use the 50 states and D.C.; Puerto Rico (126 Flock cameras, 3.9 per 100,000) appears in the tables only.
+- **Rates** use the 50 states and D.C.; Puerto Rico (153 Flock cameras, 4.8 per 100,000) appears in the tables only.
 
 | Figure | Value | How |
 |---|---|---|
-| Mapped plate readers | 143,929 | every point in the archive's `cameras` layer (DeFlock's export of OpenStreetMap plate readers), de-duplicated by OSM id |
-| Inside the map's frame | 143,595 (334 outside: Puerto Rico and elsewhere) | Albers USA projection, `cams.bin` |
-| Mapped Flock cameras | 115,437 | `brand` field equal to "Flock Safety" |
-| Flock share | 80% of all mapped readers; 84% of those with a make tagged | 115,437 / 143,929; 115,437 / 137,214 |
-| Other makes | Motorola Solutions 7,509; Genetec 3,647; Axis 2,445; Leonardo 1,259; Rekor 804; Axon 752; no make tagged 6,715 | `public/data/story/operators.json` |
+| Mapped plate readers | 147,385 | every point in the archive's `cameras` layer (DeFlock's export of OpenStreetMap plate readers), de-duplicated by OSM id |
+| Inside the map's frame | 146,999 (386 outside: Puerto Rico and elsewhere) | Albers USA projection, `cams.bin`; the 8 October figures given here before, 143,595 and 334, should have read 143,575 and 354 |
+| Mapped Flock cameras | 117,434 | `brand` field equal to "Flock Safety" |
+| Flock share | 80% of all mapped readers; 84% of those with a make tagged | 117,434 / 147,385; 117,434 / 140,518 |
+| Other makes | Motorola Solutions 7,959; Genetec 3,988; Axis 2,552; Leonardo 1,488; Rekor 935; Axon 877; no make tagged 6,867 | `public/data/story/operators.json` |
 | Never edited since first mapped | 76% | `osmVersion` equal to 1 |
-| Flock cameras, U.S. | 115,249 (50 states and D.C.); 188 elsewhere, 126 of them in Puerto Rico | point in county polygon; 43 points within 1 km of a county assigned to the nearest, 20 outside every county |
-| U.S. rate | 33.9 per 100,000 residents | 115,249 / 340,110,988 |
-| Regions | South 41.3, Midwest 39.0, West 33.3, Northeast 11.6 per 100,000 | Census regions |
-| Highest state rate | Georgia, 82.7 per 100,000 (9,251 cameras; 2.4 times the U.S. rate) | then Ohio 52.8, Texas 50.6, Indiana 49.1, Alabama 48.4 |
-| Lowest state rates | New Hampshire 1.1, Alaska 2.6, Vermont 2.8, Maine 3.3, Hawaii 4.6 | |
-| Most cameras | California 16,919; Texas 15,839 | |
-| Counties with none mapped | 883 of 3,144 (home to 3.9% of residents) | 50 states and D.C. |
-| Highest rate, counties of 1 million or more | Fulton County, Ga., 116.4 per 100,000 (1,269 cameras) | the story's zoom target, chosen by this rule |
-| Most cameras, county | Harris County, Tex., 3,717 | |
-| Flock cameras with an operator tagged | 16,500 (14%) | `operator` field present |
-| Operator classes, among those tagged | police and sheriffs 10,222 (62%); retailers and shopping centers 3,237 (20%); Flock Safety listed 1,388; other government 645; unclear 466; business 234; residential 207; schools 101 | every name with 10 or more cameras classed by hand in `data/story/operator-classes.json`; smaller ones by keyword; all published in `operator-classes.csv` |
-| Largest named operators | Lowe's 1,767; Home Depot 1,162; California Highway Patrol 441 | spelling variants grouped (`canonical` in the class file) |
-| Added in the week before the snapshot | at least 1,101 readers, 706 of them Flock's | nodes at version 1 first mapped since Oct. 1, 2026 |
+| Flock cameras, U.S. | 117,221 (50 states and D.C.); 213 elsewhere, 153 of them in Puerto Rico | point in county polygon; 42 points within 1 km of a county assigned to the nearest, 20 outside every county |
+| U.S. rate | 34.3 per 100,000 residents | 117,221 / 341,784,857 |
+| Regions | South 41.6, Midwest 39.6, West 34.0, Northeast 11.7 per 100,000 | Census regions |
+| Highest state rate | Georgia, 84.7 per 100,000 (9,571 cameras; 2.5 times the U.S. rate) | then Ohio 53.1, Texas 50.6, Alabama 50.0, Indiana 49.5 |
+| Lowest state rates | New Hampshire 0.8, Vermont 2.8, Maine 3.0, Alaska 3.4, Hawaii 4.6 | |
+| Most cameras | California 17,480; Texas 16,057 | |
+| Counties with none mapped | 880 of 3,144 (home to 3.9% of residents) | 50 states and D.C. |
+| Highest rate, counties of 1 million or more | Fulton County, Ga., 120.0 per 100,000 (1,319 cameras; population 1,098,791) | the story's zoom target, chosen by this rule |
+| Most cameras, county | Harris County, Tex., 3,790 | |
+| Flock cameras with an operator tagged | 16,317 (14%) | `operator` field present |
+| Operator classes, among those tagged | police and sheriffs 10,023 (61%); retailers and shopping centers 3,298 (20%); Flock Safety listed 1,365; other government 629; unclear 461; business 229; residential 217; schools 95 | every name with 10 or more cameras classed by hand in `data/story/operator-classes.json`; smaller ones by keyword; all published in `operator-classes.csv` |
+| Largest named operators | Lowe's 1,786; Home Depot 1,197; California Highway Patrol 437 | spelling variants grouped (`canonical` in the class file) |
+| Added in the week before the snapshot | at least 959 readers, 554 of them Flock's | nodes at version 1 first mapped since Nov. 22, 2026 |
 
 ### Mapped against published counts
 
@@ -444,35 +541,51 @@ error; the table shows how far "mapped" can sit from a published figure.
 
 | City | Mapped (police-tagged / other operator / untagged) | Published | Source |
 |---|---|---|---|
-| Oakland, Calif. | 518 (20 / 402 / 96); 380 of the "other" tagged to the CHP | 290 (2025 annual report) | `oakland-pac-2026` |
-| Denver | 139 (1 / 7 / 131) | 111 at about 70 sites (2024–25) | `denverite-2025` |
+| Oakland, Calif. | 518 (20 / 396 / 102); 375 of the "other" tagged to the CHP | 290 (2025 annual report) | `oakland-pac-2026` |
+| Denver | 145 (1 / 7 / 137) | 111 at about 70 sites (2024–25) | `denverite-2025` |
 | Lexington, Ky. | 195 (60 / 16 / 119) | 125 (December 2025) | `lexington-lpr-locations` |
-| Berkeley, Calif. | 81 (41 / 6 / 34) | 52 (2025) | `berkeleyside-2025` |
-| Dallas | 919 (62 / 10 / 847) | 684 (September 2026; 321 paid for by state grants) | `govtech-dallas-2026` |
-| Houston | 2,266 (1 / 167 / 2,098) | 3,800 police and private (2024, per city officials) | `houstonchronicle-flock-2025` |
+| Berkeley, Calif. | 80 (40 / 6 / 34) | 52 (2025) | `berkeleyside-2025` |
+| Dallas | 931 (62 / 10 / 859) | 684 (September 2026; 321 paid for by state grants) | `govtech-dallas-2026` |
+| Houston | 2,296 (1 / 168 / 2,127) | 3,800 police and private (2024, per city officials) | `houstonchronicle-flock-2025` |
 
 Piedmont, Calif., and Lafayette, Colo., were in this table until Oct. 9, 2026, with counts of 48 and 30 that
-their cited reports do not give; both were removed.
+their cited reports do not give; both were removed. Counts above are from the 29 November 2026 snapshot.
+
+The Pew Research Center made its own count from OpenStreetMap (`pew-flock-2026`, Nov. 9, 2026), pulled through the
+Overpass API on Sept. 17, 2026, against nodes tagged as surveillance, ALPR and Flock Safety. Its figures sit below
+this site's, as an earlier pull and a narrower filter would, and rank the states the same way at the top:
+
+| Figure | Pew (Sept. 17, 2026) | This site (Nov. 29, 2026) |
+|---|---|---|
+| Flock cameras, 50 states and D.C. | 109,577 | 117,221 |
+| Highest rates | Georgia 80, Ohio 51, Texas 49 per 100,000, "followed closely by Indiana and Alabama" | Georgia 84.7, Ohio 53.1, Texas 50.6, then Alabama 50.0 and Indiana 49.5 |
+| Georgia; Ohio; Texas, cameras | 8,944; 6,024; 15,318 | 9,571; 6,322; 16,057 |
+| Harris County; Fulton County | 3,490; 1,244 | 3,790; 1,319 |
+
+Pew credits "U.S. Census Bureau 2025 population estimates," but its state rates match the July 1, 2024 estimates
+(Georgia 80.0 with those, 79.1 with July 1, 2025; computed here); this site uses July 1, 2025. Pew's count of
+transparency portals, 1,517 as of Sept. 21, 2026, comes from Eyes On Flock, below.
 
 ### Eyes On Flock counts
 
 Eyes On Flock (`eyesonflock-2026`), an independent project that does not name its operators, collects the settings
 agencies publish on their Flock transparency portals. It publishes them agency by agency, not as totals, so the
 counts on the Claims and Data pages were computed here from its data feed (`https://eyesonflock.com/api/v1/data`,
-downloaded 16 October 2026): 1,603 portals, most of them last updated Oct. 13 or 14, 2026. Only agencies that
-publish a portal are counted; the project calls them "only a fraction."
+downloaded 29 November 2026, `snapshot_date` 2026-11-13): 1,685 portals, most of them last updated Nov. 12 or 13,
+2026. Only agencies that publish a portal are counted; the project calls them "only a fraction." The counts of
+16 October 2026, from 1,603 portals, are in parentheses.
 
 | Figure | Value | How |
 |---|---|---|
-| Portals that state a retention period | 1,525 of 1,603 | `data_retention` is a number of days |
-| 30 days / less / more | 1,192 / 288 / 45 | the longest, 1,095 days, in three New Jersey towns |
-| Portals that say how many outside organizations can search their cameras | 1,049 | `organization_count` is a number |
-| Of those, at least one | 961, with a median of 273 | `organization_count` of 1 or more |
-| Portals that list a federal organization | 280; most often the U.S. Postal Inspection Service, listed by 234 | an entry in `organizations_shared_with` marked "[Federal]" |
+| Portals that state a retention period | 1,599 of 1,685 (1,525 of 1,603) | `data_retention` is a number of days |
+| 30 days / less / more | 1,249 / 307 / 43 (1,192 / 288 / 45); 102 of the 307 at seven days | the longest, 1,095 days, in three New Jersey towns |
+| Portals that say how many outside organizations can search their cameras | 1,104 (1,049) | `organization_count` is a number |
+| Of those, at least one | 1,015, with a median of 264 (961; 273) | `organization_count` of 1 or more |
+| Portals that list a federal organization | 298; most often the U.S. Postal Inspection Service, listed by 251 (280; 234) | an entry in `organizations_shared_with` marked "[Federal]" |
 
 ### Two camera snapshots
 
-The story's map, counts and rates use the 8 October 2026 snapshot. The Outcomes page keeps the 17 July 2026
+The story's map, counts and rates use the 29 November 2026 snapshot. The Outcomes page keeps the 17 July 2026
 GeoJSON snapshot (116,723 readers; `data/story/raw/cameras-us-hourly-2026-07-17.geojson`, pinned in the manifest),
 because its records were matched to the cameras mapped while they were made. Windsor, Conn., shows why: its 16
 cameras were switched off in February 2026, the town council voted 5–4 on July 6 not to turn them back on, and

@@ -17,10 +17,12 @@ const verbose = args.includes("--verbose");
 const DIST = path.resolve(import.meta.dirname, "../dist");
 const KB = 1024;
 /** Budgets in compressed bytes, before the reader scrolls, set a little above what each page weighed on Oct. 8, 2026,
- *  so a regression fails the run. The home page and Outcomes include the national map's camera file (278 KB); the
- *  reference pages share the content bundle (66 KB). The components page on a desktop loads its 3D engine and models
- *  by design, so it is reported there but held to its budget only on phones, which get stills. */
-const BUDGET = { home: [600, 30], outcomes: [650, 100], components: [450, 100], other: [300, 100] };
+ *  so a regression fails the run. The home page and Outcomes include the national map's camera file (283 KB on
+ *  Nov. 29, 2026); the reference pages share the content bundle (76 KB), and their JavaScript limit went from 100 to
+ *  110 KB on Nov. 29, 2026, when the eighth review took the source list from 193 entries to 232 and that bundle from 71 KB. The components page on a
+ *  desktop loads its 3D engine and models by design, so it is reported there but held to its budget only on phones,
+ *  which get stills. */
+const BUDGET = { home: [600, 30], outcomes: [650, 110], components: [450, 110], other: [300, 110] };
 const PAGES = { home: "/", deployments: "/deployments/", components: "/components/", data: "/data/", journey: "/journey/", outcomes: "/outcomes/", claims: "/claims/", economics: "/economics/", sources: "/sources/" };
 const PRECOMPRESSED = /\.(bin|jpe?g|png|webp|avif|woff2?|glb)$/i;
 

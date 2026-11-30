@@ -473,7 +473,8 @@ string except identifiers: ids, URLs and part numbers such as `401-00027-3 "Cass
 Chart labels, tooltips and table cells take the same step. A Playwright test reads every page's visible text,
 title, share tags and labels, and fails on straight quotes, ISO dates, "%" in running text, a postal code after
 a city, British spellings, spelled-out numbers from 10 up, "US" or "Inc" without points, and "ACLU," "FBI" or
-"AI" without them; one exception, a module's product name, is listed in `tests/style-allow.json`. The source
+"AI" without them; two exceptions, a module's product name and the title of a Senate hearing, are listed in
+`tests/style-allow.json`. The source
 checker's list of banned words now covers every content file. Section heads are one `h2` style, the story's,
 and a test checks that no page skips a heading level.
 
@@ -569,21 +570,75 @@ seventh table of `docs/fact-check.md`.
   that had not changed. Each page now carries the date it last changed.
 - **No em dashes.** The style test now fails on an em dash between words.
 
-## 10. Numbers for the article
+## 10. November 29: before publication
+
+A last review before the site was posted, in three parts.
+
+**The data.** DeFlock's archive was read again, now with 147,385 mapped plate readers and 117,434 Flock cameras,
+and every computed figure was rebuilt, with rates on the Census Bureau's Vintage 2025 population estimates (the
+2024 boundaries stay, since the Census Bureau has not changed them). The rankings the prose names by hand were
+checked against the new tables: Alabama passed Indiana, and the sentence follows; Georgia and Fulton County still
+lead, so the map's zoom targets stand. Three operators with 10 or more cameras were classed by hand. The Outcomes
+page keeps its July 17 snapshot; the July file's checksum still matches the manifest. Eyes On Flock's feed was
+recounted (1,685 portals as of Nov. 13). The Pew Research Center's count of Flock cameras, published Nov. 9, gave an
+independent check, and its comparison with the site's is in the ledger.
+
+**The news.** Three research passes covered the pages' time-sensitive statements and what happened after Oct. 16;
+each fact was then read in its original before it went in. The largest changes: a federal judge in Oklahoma held a
+warrantless search of plate-reader records to be a Fourth Amendment search (Oct. 1; the government has appealed);
+Flock published its first security advisories and had told police customers in September of a "security
+incident" at a third-party map service; Flock's letters to Congress and to West Virginia legislators say the
+national lookup takes only full-plate searches and that about half of eligible customers had joined it; in Texas,
+the comptroller barred his grants from plate readers and the Tribune called the state grants' return "unlikely"
+after the governor lost re-election; San Diego, Henrico County, League City and Fresno ended or dropped the cameras,
+and Evansville renewed. Every link was tested; four were dead, and each was replaced or dated. The 21 corrections,
+the places where the research differed from the originals, and the snapshot's old and new figures are the eighth
+table of `docs/fact-check.md`.
+
+**The pages.** Every page now names its canonical address and carries `og:url`, `og:type` and `og:site_name`; the
+site has a `robots.txt`, a `sitemap.xml` and its own 404 page. The share image and the map poster are now exactly
+the size the tags declare (they had been 48 pixels taller). An axe-core scan of all nine pages at desktop and phone
+width found eight serious issues, all fixed: the gray used for small labels measured 4.48:1 on the tinted panels
+(now 4.5:1 or better), the timeline's markers carried labels without a role, and the 3D canvas took a tab index of
+1 from Babylon's default (now 0). The state chart's note still gave the 2024 population date, and its bar labels
+now keep one decimal. An independent review of the changed graphics found three things to fix before
+publication, all fixed: on phones the ruler's labels ran past the one-year mark (the 7-, 21- and 30-day entries
+now have short phone labels, and the note names the three states); the court table's subtitle could be read as
+not naming Flock, and most of its sources sat behind a "more" button (each record now carries its own); and two
+charts abbreviated a month that stood with only a year, which the style test now catches. The JavaScript budget for the reference pages went from 100 to 110 KB, because the 39 new
+sources and longer entries took the shared content bundle from 71 KB to 76 KB. WebGPU could not be exercised here,
+since the container's software adapter loses its device at once; every shader the locator uses has a WGSL version,
+so Babylon should not fetch its GLSL compilers from its CDN, but that is checked in code, not in a browser.
+
+### Decisions
+
+- **Dated, not dropped.** Where an original could not be reread (the FCC's grantee record), the statement gives
+  the date it was last read; where one was withdrawn (Cincinnati's dataset), the entry says so and cites its
+  replacement.
+- **The original's words over the summary's.** DFT Communications said it had not allowed Flock cameras on its
+  poles and that any placed there were placed without its consent; the site had said cameras were attached.
+- **Verdicts by the page's rule.** One district court's ruling, under appeal, does not make "Police need a warrant"
+  supported; the entry gives the rulings on both sides.
+- **The outcomes stay pinned.** Agency records were updated where their sources changed, but the camera snapshot
+  they were matched against is still July's.
+- **A contact address out of the code.** The Outcomes script's User-Agent carried a personal email address; it now
+  names the project's repository, as the story's fetch script does.
+
+## 11. Numbers for the article
 
 | What | Figure |
 |---|---|
 | Pages | 9 (home, deployments, components, data, journey, outcomes, claims, economics, sources) |
-| Commits | 68, Sept. 4 to Oct. 16, 2026 |
-| Bibliography rows | 193, tagged flock, independent, government or court |
+| Commits | 73, Sept. 4 to Nov. 29, 2026 |
+| Bibliography rows | 232, tagged flock, independent, government or court |
 | Content files | 15 JSON files validated by schema at build |
 | 3D models | 4 GLB files from parametric Blender scripts |
 | Stills | 26 rendered images |
 | Playwright tests | 22 |
 | Sweep | 9 pages at 10 sizes (6 desktop, 4 phone including one held sideways), zero findings at each push |
-| Mapped cameras, story | 143,929 readers, 115,437 Flock (Oct. 8, 2026) |
+| Mapped cameras, story | 147,385 readers, 117,434 Flock (Nov. 29, 2026) |
 | Mapped cameras, outcomes | 116,723 readers, 96,484 Flock (July 17, 2026, the snapshot the records were matched against) |
 | Outcome locations | 74 tied to fixed cameras, 55 placed, 21 within 150 m of a mapped camera |
 | Claims checked in the October fact-checks | about 250 on the home page, in two independent passes; every number on the eight reference pages, in four more |
-| Corrections from the reference pages' reviews | 22 in the fourth review, 39 in the fifth, 20 in the sixth; 16 in the seventh, against the news of Oct. 16 |
-| Home page weight before the first scroll | about 480 KB compressed, of which 13 KB JavaScript and 278 KB the map's camera file (`scripts/budget.mjs`) |
+| Corrections from the reference pages' reviews | 22 in the fourth review, 39 in the fifth, 20 in the sixth; 16 in the seventh, against the news of Oct. 16; 21 in the eighth, before publication, with the map refreshed to Nov. 29 |
+| Home page weight before the first scroll | about 497 KB compressed, of which 15 KB JavaScript and 283 KB the map's camera file (`scripts/budget.mjs`, Nov. 29, 2026) |

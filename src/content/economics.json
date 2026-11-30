@@ -483,7 +483,7 @@
   "workforce": [
     {
       "k": "In-house",
-      "v": "Traveling field technicians install and maintain the cameras and may travel up to half the time, according to a Flock job posting, which lists pay of $55,000 to $65,000",
+      "v": "Field technicians install and maintain the cameras, solar panels and mounting poles and travel across a region, according to a Flock job posting from November 2026, which lists pay of $55,000 to $65,000 a year plus overtime",
       "sources": [
         "flock-field-tech-job"
       ]
@@ -539,10 +539,10 @@
       "scenario": "Utility or telecom pole",
       "permit": "Attachment agreement with the pole owner",
       "who": "Customer or Flock; not always documented",
-      "note": "One telecom company stated that cameras were attached to its poles without its knowledge",
+      "note": "One telecom company said it had allowed no Flock cameras on its poles and that any installed there were put up without its consent or knowledge",
       "sources": [
         "flock-impl-guide",
-        "dft-poles"
+        "postjournal-dft-2026"
       ]
     },
     {

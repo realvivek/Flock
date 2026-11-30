@@ -1,12 +1,12 @@
 {
   "statements": [
     { "tag": "flock", "who": "Flock Safety, 2025 Impact Census", "text": "About 700 agencies surveyed in 43 states. Flock says its technology “supported” about 1 million investigations in 2025, about 20 percent of cleared cases, and helped locate about 10,000 missing people. Flock calls the results “directional estimates rather than audited totals.”", "sources": ["flock-impact-2026"] },
-    { "tag": "flock", "who": "Flock Safety", "text": "More than 20 billion plate scans a month across the network, according to Flock's website, as reported in November 2025.", "sources": ["nbc-flock-2025"] },
-    { "tag": "independent", "who": "Institute for Justice database", "text": "More than 100 incidents of license plate reader abuse and misuse, compiled from news reports and records.", "sources": ["ij-abuse-2026"] }
+    { "tag": "flock", "who": "Flock Safety", "text": "More than 20 billion vehicle reads a month across the network, in 49 states, according to a Flock post from February 2026.", "sources": ["flock-reads-2026"] },
+    { "tag": "independent", "who": "Institute for Justice database", "text": "More than 240 incidents of license plate reader abuse and misuse, compiled from news reports and records, according to the institute's Senate testimony in September 2026.", "sources": ["ij-abuse-2026", "ij-senate-2026"] }
   ],
   "excluded": [
-    { "what": "Cincinnati calls for service with type LPR, 2018 to 2022: 2,398 calls with coordinates and dispositions including 47 auto-theft recovery reports and 28 calls closed with an arrest", "why": "The vendor for that period is not confirmed as Flock; the call type ends in 2022", "sources": ["cincinnati-cfs"] },
-    { "what": "Minneapolis 911 incidents with the problem type “License Plate Reader”: 208 calls since November 2025, with street-level coordinates and dispositions", "why": "The city states its readers are not Flock", "sources": ["minneapolis-911"] },
+    { "what": "Cincinnati calls for service with type LPR, 2018 to 2022: 2,398 calls with coordinates and dispositions including 47 auto-theft recovery reports and 28 calls closed with an arrest", "why": "The vendor for that period is not confirmed as Flock, and the call type ends in 2022; the city has since replaced the dataset with one that begins in 2023 and has no such type", "sources": ["cincinnati-cfs", "cincinnati-cfs-2026"] },
+    { "what": "Minneapolis 911 incidents with the problem type “License Plate Reader”: 208 calls from November 2025 to June 2026, and none since, with street-level coordinates and dispositions", "why": "The city states its readers are not Flock", "sources": ["minneapolis-911"] },
     { "what": "Connecticut camera lists from 20 departments obtained by a television station", "why": "Locations without outcome counts; not published as data", "sources": ["wfsb-ct-2026"] },
     { "what": "Minnesota statutory reader logs (times, plates captured, matches by category, fixed locations)", "why": "Published per agency behind script-rendered pages; obtainable by records request", "sources": ["mn-bca-lpr"] }
   ]

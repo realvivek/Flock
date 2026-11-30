@@ -50,8 +50,10 @@ export function texasFigure(ctx: Ctx): string {
 <li><span class="n">3,200</span><span class="t">Flock cameras or more installed with its help by state and local agencies since 2023</span></li>
 <li class="is-stop"><span class="n">Aug. 27, 2026</span><span class="t">The governor orders state agencies to pause funding for Flock cameras</span></li>
 <li class="is-stop"><span class="n">More than 900</span><span class="t">cameras switched off by at least 14 cities and counties by late September, The Texas Tribune counted</span></li>
+<li class="is-stop"><span class="n">Oct. 13, 2026</span><span class="t">The state comptroller bars his office’s grants from paying for plate readers</span></li>
+<li class="is-stop"><span class="n">November 2026</span><span class="t">With a new governor elected, the grants’ return “appears unlikely,” the Tribune reports; state senators file a bill to end them</span></li>
 </ol>`;
-  const f1 = frame("texas", cfg("Texas paid for cameras with a $1 insurance fee, then paused the money", "How state money reached state and local Flock networks, as The Texas Tribune reported it", ["texastribune-abbott-2026", "texastribune-dps-2026", "texastribune-unplugged-2026"]), ctx, flow);
+  const f1 = frame("texas", cfg("Texas paid for cameras with a $1 insurance fee, then paused the money", "How state money reached state and local Flock networks, as The Texas Tribune and the state comptroller reported it", ["texastribune-abbott-2026", "texastribune-dps-2026", "texastribune-unplugged-2026", "texas-comptroller-2026", "texastribune-grants-bill-2026"]), ctx, flow);
   // Dallas: 684 cameras, 321 of them paid for by state grants
   const n = 684, off = 321;
   const unit = (narrow: boolean) => {

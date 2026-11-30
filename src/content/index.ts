@@ -14,7 +14,10 @@ import { typeset } from "../viz/format";
 
 // Text from the content files is set with typographic quotes and apostrophes as it loads (identifiers, links and part
 // numbers stay as written).
-export const sources = typeset(SourcesFile.parse(sourcesRaw).sources);
+const sourcesFile = SourcesFile.parse(sourcesRaw);
+export const sources = typeset(sourcesFile.sources);
+/** The date every link was last requested, whether or not its fact was re-read then. */
+export const linksTested = sourcesFile.linksTested;
 export const components = typeset(ComponentsFile.parse(componentsRaw));
 export const install = typeset(InstallFile.parse(installRaw));
 export const dataflow = typeset(DataflowFile.parse(dataflowRaw));

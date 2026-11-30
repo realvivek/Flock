@@ -58,11 +58,11 @@
       "id": "search", "status": "Searchable", "where": "FlockOS, any partner agency", "when": "any time before deletion", "icon": "search",
       "title": "Searchable by the agencies the owner shares with",
       "line": "Agencies the owner shares with can search it, giving a reason typed by hand.",
-      "body": "A user in a customer agency can search by plate, description, natural language or co-traveling vehicles, across the agency's cameras, its sharing partners, and a national lookup that about 75 percent of law enforcement customers joined, according to Flock's statement to Congress. The audit log of a Johnson County, Tex., search on May 9, 2025, lists 83,345 cameras in 6,809 networks.",
+      "body": "A user in a customer agency can search by plate, description, natural language or co-traveling vehicles across the agency's cameras and those of its sharing partners. Searches of Flock's national lookup must be for an exact full plate, Flock says; about 75 percent of law enforcement customers had joined it in 2025, Flock told Congress, and about half of customers in the states where it is offered by October 2026. The audit log of a Johnson County, Tex., search on May 9, 2025, lists 83,345 cameras in 6,809 networks.",
       "packed": ["A row in the audit log: who, when, how many cameras, and the reason typed in"],
       "opens": "Any user at any agency that shares with the camera's owner, with a free-text reason. In a review of 12 million searches, the Electronic Frontier Foundation found about one in five gave a generic reason such as “investigation.”",
       "hops": ["hop-10", "hop-11"],
-      "sources": ["flock-platform", "wyden-ftc-2025", "404-texas-2025", "eff-texas-2025", "eff-protesters-2025"]
+      "sources": ["flock-platform", "flock-hawley-letter-2026", "wyden-ftc-2025", "flock-wv-letter-2026", "404-texas-2025", "eff-texas-2025", "eff-protesters-2025"]
     },
     {
       "id": "delete", "status": "Deleted", "where": "Object storage lifecycle", "when": "after seven days for new customers", "icon": "bin",

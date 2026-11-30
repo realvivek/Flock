@@ -17,10 +17,11 @@
         "recoveries": 337,
         "arrests": 74
       },
-      "note": "The inspector general's review covers Aug. 1 to Sept. 30, 2025. Reads are for all of the department's readers; alerts are the 50,183 from its in-car readers (5,911 unique plates). Officers recorded no action on 4,575; 161 alerts were accurate reads of cars that, it turned out, had not been stolen, from records that were not updated in time; 337 stolen vehicles were recovered; 68 stops produced 74 arrests. The review says the records do not fully document what officers did. The department let its Flock contract expire on July 11, 2026, suspending the agreement.",
+      "note": "The inspector general's review covers Aug. 1 to Sept. 30, 2025. Reads are for all of the department's readers; alerts are the 50,183 from its in-car readers (5,911 unique plates). Officers recorded no action on 4,575; 161 alerts were accurate reads of cars that, it turned out, had not been stolen, from records that were not updated in time; 337 stolen vehicles were recovered; 68 stops produced 74 arrests. The review says the records do not fully document what officers did. The department let its Flock contract expire on July 11, 2026, suspending the agreement; in October, the City Council let a three-month, no-cost pilot of Axon plate readers on streetlights go ahead.",
       "sources": [
         "lapd-oig-2026",
-        "foxla-lapd-2026"
+        "foxla-lapd-2026",
+        "laist-lapd-2026"
       ]
     },
     {
@@ -60,9 +61,11 @@
         "recoveries": 31,
         "arrests": null
       },
-      "note": "Alerts are 1,748 on official lists plus 18,638 on agency custom lists. Reads cover the only 38-day window the system still held; purge data for 2025 was unavailable. Reader data was used in 49 investigations. The department shares camera access with 299 agencies.",
+      "note": "Alerts are 1,748 on official lists plus 18,638 on agency custom lists. Reads cover the only 38-day window the system still held; purge data for 2025 was unavailable. Reader data was used in 49 investigations. At the time of the audit, the department shared camera access with 299 agencies; in August 2026 it stopped sharing with agencies outside Brown County, and a revised policy in September cut retention from 30 days to seven.",
       "sources": [
-        "greenbay-audit-2026"
+        "greenbay-audit-2026",
+        "wpr-greenbay-2026",
+        "fox11-greenbay-2026"
       ],
       "mixedWindows": true
     },
@@ -256,10 +259,10 @@
         "alerts": null,
         "falseAlerts": null,
         "stops": null,
-        "recoveries": 371,
-        "arrests": 822
+        "recoveries": 387,
+        "arrests": 847
       },
-      "note": "Arrests are “individuals charged” (1,985 charges). Also 43 stolen plates, 521 warrants served, 32 missing persons located, 166 firearms seized.",
+      "note": "Arrests are “individuals charged” (2,037 charges). Also 43 stolen plates, 523 warrants served, 37 missing persons located, 171 firearms seized and 236 leads for investigations, as the city listed them on Nov. 29, 2026.",
       "sources": [
         "lexington-lpr"
       ],
@@ -328,10 +331,11 @@
         "recoveries": null,
         "arrests": null
       },
-      "note": "The town publishes camera sites and 10 dated cases rather than counts. Its cameras were switched off in February 2026, and on July 6 the council voted 5 to 4 to keep them off.",
+      "note": "The town publishes camera sites and 10 dated cases rather than counts. Its cameras were switched off in February 2026, and on July 6 the council voted 5 to 4 to keep them off; they began coming down in September.",
       "sources": [
         "windsor-lpr-faq-2025",
-        "patch-windsor-2026"
+        "patch-windsor-2026",
+        "ctmirror-windsor-2026"
       ]
     }
   ]

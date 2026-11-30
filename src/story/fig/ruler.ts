@@ -5,12 +5,13 @@ import { frame, dataTable, type Ctx } from "../frame.ts";
 import type { FigureCfg } from "../schema.ts";
 
 const S = 1, MIN = 60, HR = 3600, DAY = 86400, YR = 365 * DAY;
-interface Keep { days: number; title: string; sub?: string; hi?: boolean }
+/** `short` replaces title and sub on a phone, where the list must end above the one-year tick */
+interface Keep { days: number; title: string; sub?: string; short?: string; hi?: boolean }
 const ALERT = { t0: 10, t1: 15, title: "Alert to officers", sub: "10 to 15 seconds on average" };
 const KEEP: Keep[] = [
-  { days: 7, title: "Flock’s default for new customers", sub: "since Aug. 13", hi: true },
-  { days: 21, title: "Virginia and Washington limits" },
-  { days: 30, title: "Flock’s earlier default;", sub: "existing customers keep their settings" },
+  { days: 7, title: "Flock’s default for new customers", sub: "since Aug.\u00a013,\u00a02026", short: "Flock’s default for new customers", hi: true },
+  { days: 21, title: "Virginia, Washington and Connecticut limits", short: "Limits in three states" },
+  { days: 30, title: "Flock’s earlier default;", sub: "existing customers keep their settings", short: "Flock’s earlier default" },
   { days: 60, title: "California Highway Patrol limit" },
 ];
 const EVIDENCE = { title: "Evidence Mode", sub: "Kept for an investigation; no published limit" };
@@ -51,7 +52,7 @@ function draw(W: number, narrow: boolean): string {
   // first dot and stacks downward, each entry joined to its dot by a leader
   const y0 = y(KEEP[0]!.days * DAY);
   const dayW = Math.max(...KEEP.map((k) => textWidth(`${k.days} days`, fs, 700))) + 8;
-  const items = KEEP.map((k) => ({ k, lines: wrap(`${k.title}${k.sub ? ` ${k.sub}` : ""}`, maxW - dayW, fs) }));
+  const items = KEEP.map((k) => ({ k, lines: wrap(narrow && k.short ? k.short : `${k.title}${k.sub ? ` ${k.sub}` : ""}`, maxW - dayW, fs) }));
   const gap = narrow ? 6 : 5;
   out += text(LX, y0 - lh * 1.05, "Deleted after", { "font-size": fs, "font-weight": 700, fill: "var(--ink-3)", "letter-spacing": 0.3 });
   let cy = y0 + fs * 0.36;
@@ -74,7 +75,7 @@ function draw(W: number, narrow: boolean): string {
     + text(LX, ey + 2, EVIDENCE.title, { "font-size": fs, "font-weight": 700, fill: "var(--ink)" })
     + wrap(EVIDENCE.sub, maxW, fsSub).map((l, i) => text(LX, ey + 2 + (i + 1) * lh, l, { "font-size": fsSub, fill: "var(--ink-2)" })).join(""), { class: "ruler-ev" });
   const H = ey + 2 + (wrap(EVIDENCE.sub, maxW, fsSub).length + 0.6) * lh;
-  return svg(W, Math.ceil(H), out, { cls: narrow ? "v-narrow" : "v-wide", label: "Time scale from a plate read: an alert to officers in 10 to 15 seconds on average; reads deleted after 7 days by Flock's default for new customers, 21 days under Virginia and Washington law, 30 days under Flock's earlier default and 60 days for the California Highway Patrol; and Evidence Mode, with no published limit." });
+  return svg(W, Math.ceil(H), out, { cls: narrow ? "v-narrow" : "v-wide", label: "Time scale from a plate read: an alert to officers in 10 to 15 seconds on average; reads deleted after 7 days by Flock's default for new customers, 21 days under Virginia, Washington and Connecticut law, 30 days under Flock's earlier default and 60 days for the California Highway Patrol; and Evidence Mode, with no published limit." });
 }
 
 export function rulerFigure(cfg: FigureCfg, ctx: Ctx): string {

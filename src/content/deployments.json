@@ -12,13 +12,14 @@
   "records": [
     {
       "k": "Federal",
-      "v": "Contracts are listed in USAspending and the Federal Procurement Data System under Flock Group Inc. (UEI QDLLBKCGL851). Three contracts totaling $520,050 are on record as of Oct. 9, 2026: one with the United States Park Police and two with the Department of Veterans Affairs. Customs and Border Protection and Homeland Security Investigations held pilot access in 2025, which Flock said it paused.",
+      "v": "Contracts are listed in USAspending and the Federal Procurement Data System under Flock Group Inc. (UEI QDLLBKCGL851). Three contracts totaling $520,050 are on record as of Nov. 29, 2026: one with the United States Park Police and two with the Department of Veterans Affairs. Customs and Border Protection and Homeland Security Investigations held pilot access in 2025, which Flock said it paused and, by February 2026, had ended.",
       "sources": [
         "usaspending-flock",
         "usaspending-uspp-2025",
         "usaspending-va-2023",
         "usaspending-va-2025",
         "404-cbp-2025",
+        "npr-flock-2026",
         "wyden-flock-2025"
       ]
     },
@@ -56,13 +57,14 @@
       "agency": "Texas Department of Public Safety",
       "level": "State",
       "state": "TX",
-      "cameras": "1,183 proposed; at least 940 installed as of Sept. 2, 2026, according to an email a lawmaker shared",
+      "cameras": "1,183 proposed; 940 installed with state funds, The Texas Tribune reported in November 2026",
       "value": "$26 million contract (2025); $15.9 million plus $3 million in Motor Vehicle Crime Prevention Authority funding",
       "term": "Operation Lone Star and state roads; 206 partner agencies",
       "note": "The governor's order of Aug. 27, 2026, paused state funding; on Sept. 4, the department said it would pause installing more cameras but keep using its own",
       "sources": [
         "texastribune-2026",
         "texastribune-dps-2026",
+        "texastribune-grants-bill-2026",
         "texastribune-abbott-2026"
       ]
     },
@@ -99,13 +101,15 @@
       "cameras": "684",
       "value": "$5.7 million, of which nearly $1.7 million came from a state grant and $125,000 from a federal homeland security grant",
       "term": "Three years, approved May 2025",
-      "note": "On Sept. 1, 2026, the department said it would switch off the 321 cameras paid for by state grants. On Sept. 30, after a meeting with Flock's chief executive, it said they would stay on for 90 days; The Texas Tribune reported that Flock paused the city's payments for them",
+      "note": "On Sept. 1, 2026, the department said it would switch off the 321 cameras paid for by state grants. On Sept. 30, after a meeting with Flock's chief executive, it said they would stay on for 90 days; The Texas Tribune reported that Flock paused the city's payments for them. In September, the department cut outside access to its cameras from more than 1,500 agencies to 202, all in Texas, and stopped sharing with federal agencies, NBC DFW reported; the grant-funded cameras were still on as of Nov. 10, 2026",
       "sources": [
         "govtech-dallas-2025",
         "govtech-dallas-2026",
         "texastribune-dps-2026",
         "fox4-dallas-2026",
-        "texastribune-reprieve-2026"
+        "texastribune-reprieve-2026",
+        "nbcdfw-dallas-2026",
+        "peoplenews-dallas-2026"
       ]
     },
     {
@@ -128,10 +132,11 @@
       "cameras": "More than 40 plate readers, 17 video cameras, two drones, two gunshot detectors",
       "value": "$2.1 million",
       "term": "Five years, approved 6 to 4 in July 2026",
-      "note": "Contract unsigned as of Sept. 2, 2026",
+      "note": "Contract unsigned as of Sept. 14, 2026, when the council approved rules for the cameras' use, 7 to 2",
       "sources": [
         "wvwatch-huntington-2026",
-        "heralddispatch-huntington-2026"
+        "heralddispatch-huntington-2026",
+        "metronews-huntington-2026"
       ]
     },
     {
@@ -141,11 +146,13 @@
       "cameras": "About 150 plate readers",
       "value": "$702,500 state grant",
       "term": "From May 2025",
-      "note": "Use of the state-funded cameras halted after the governor's order of Aug. 27, 2026; the City Council later voted to remove them, The Texas Tribune reported on Oct. 2",
+      "note": "Use of the state-funded cameras halted after the governor's order of Aug. 27, 2026; on Sept. 15, the City Council voted unanimously to ask Flock to remove them within 60 days, and removal had begun by mid-October",
       "sources": [
         "elpasomatters-2026",
         "texastribune-abbott-2026",
-        "texastribune-reprieve-2026"
+        "texastribune-reprieve-2026",
+        "elpasomatters-sept-2026",
+        "elpasomatters-oct-2026"
       ]
     },
     {
@@ -155,9 +162,10 @@
       "cameras": "39",
       "value": "$597,000",
       "term": "Three years; signed months before WJAR reported it on July 30, 2026",
-      "note": "Statewide; two towns declined installation",
+      "note": "Statewide; two towns declined installation. The governor paused installation in August with 24 of the 39 installed and on Oct. 19, 2026, extended the pause to allow time to draft legislation",
       "sources": [
-        "turnto10-ri-2026"
+        "turnto10-ri-2026",
+        "wjar-ri-2026"
       ]
     },
     {

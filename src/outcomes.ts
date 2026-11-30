@@ -136,7 +136,7 @@ function cityFigure(d: Data, key: string, ctx: Ctx, ids: string[]): string {
   const cfg: FigureCfg = key === "nashville"
     ? { title: `${cap1(ap(m))} of Nashville’s ${fixed.length} fixed pilot sites lie within 150 meters of a mapped Flock camera`, sub: `Each ring is a fixed pilot site, numbered as in the table and sized by its verified hits; ${wedge}`, notes: ["The four mobile units have no fixed site. The report does not name the maker of the fixed cameras, so the mapped camera nearest a site may not be the pilot’s."], sources: [] }
     : key === "windsor"
-      ? { title: `${cap1(ap(m))} of Windsor’s ${fixed.length} listed camera sites have a mapped Flock camera within 150 meters`, sub: `Each ring is a camera site from the town’s list, numbered as in the table; ${wedge}`, notes: ["The town publishes no counts, so the rings are one size. Its cameras have been switched off since February 2026."], sources: [] }
+      ? { title: `${cap1(ap(m))} of Windsor’s ${fixed.length} listed camera sites have a mapped Flock camera within 150 meters`, sub: `Each ring is a camera site from the town’s list, numbered as in the table; ${wedge}`, notes: ["The town publishes no counts, so the rings are one size. Its cameras were switched off in February 2026 and began coming down that September."], sources: [] }
       : { title: `${cap1(ap(m))} of the ${fixed.length} intersections with FLOCK calls lie within 150 meters of a mapped Flock camera`, sub: `Each ring is an intersection with calls ${span ? `from ${span}` : "in the window"}, numbered as in the table and sized by its calls; ${wedge}`, notes: ["A call is a dispatch with the FLOCK nature code; the table gives how each one was closed."], sources: [] };
   cfg.sources = [...ids, "deflock-data", "census-boundaries-2024"];
   const body = `<div class="panel" data-panel="${key}"><canvas aria-label="${escape(`Map: ${cfg.title}`)}"></canvas><p class="panel-cap"></p></div>${cityKey(all.filter((s) => s.lat != null), key)}`;
@@ -195,7 +195,7 @@ function recordsFigure(d: Data, ctx: Ctx, onMap: number): string {
   const cfg: FigureCfg = {
     title: `${matched.length} of ${fixed.length} published outcome entries lie within 150 meters of a mapped camera`,
     sub: `Each square is one entry in a published record of results (a pilot site, a camera site, an intersection, a news report or a court case), by whether it could be placed within 150 meters, about 500 feet, of a Flock camera on the map of ${apDate(d.cameras.asOf.slice(0, 10))}`,
-    notes: [`Of the ${matched.length} within 150 meters, ${ap(res)} report a stop, a recovery or an arrest; ${ap(matched.length - res - none)} report hits or calls only, and ${ap(none)} are camera sites with no case named. ${cap1(ap(windsor))} of the ${matched.length} are in Windsor, Conn., where the cameras have been switched off since February 2026.${mobile ? ` ${cap1(ap(mobile))} of Nashville’s entries are mobile units with no fixed site.` : ""} The entries were matched against the ${d.cameras.flock.toLocaleString("en-US")} Flock cameras on that map; ${onMap.toLocaleString("en-US")} are mapped in the 50 states and D.C. as of Oct. 8, 2026.`],
+    notes: [`Of the ${matched.length} within 150 meters, ${ap(res)} report a stop, a recovery or an arrest; ${ap(matched.length - res - none)} report hits or calls only, and ${ap(none)} are camera sites with no case named. ${cap1(ap(windsor))} of the ${matched.length} are in Windsor, Conn., where the cameras were switched off in February 2026 and began coming down that September.${mobile ? ` ${cap1(ap(mobile))} of Nashville’s entries are mobile units with no fixed site.` : ""} The entries were matched against the ${d.cameras.flock.toLocaleString("en-US")} Flock cameras on that map; ${onMap.toLocaleString("en-US")} are mapped in the 50 states and D.C. as of ${apDate(String(ctx.stats.snapshot?.value ?? ""))}.`],
     sources: srcs,
   };
   return frame("records", cfg, ctx, draw(WIDE, false) + draw(NARROW, true), { level: 2, table, cls: "outcomes-lead" });
@@ -268,9 +268,11 @@ export async function buildOutcomes(host: HTMLElement): Promise<void> {
   // Courts without a site, most recent first
   const cc = d.courts.filter((c) => !d.sites.some((s) => s.id === `court-${c.id}`)).sort((a, b) => b.date.localeCompare(a.date));
   if (cc.length) {
-    const cs = el("section", "source-block"); cs.innerHTML = `<div class="sec-head"><h3>Other court records citing a Flock read</h3><p class="lede small">Filings and opinions that rely on a read or alert without naming the camera. The legal outcome is the record’s, not the case’s final result.</p></div>`;
+    const cs = el("section", "source-block"); cs.innerHTML = `<div class="sec-head"><h3>Other court records citing a Flock read</h3><p class="lede small">Filings and opinions that tie a case to a Flock read, alert or search without naming a camera. The legal outcome is the record’s, not the case’s final result.</p></div>`;
     const ct = el("div", "tablewrap stack"); ct.innerHTML = `<table class="rung-table"><thead><tr><th>Case</th><th>Court</th><th>Date</th><th>Offense</th><th>What the read did</th><th>Record</th></tr></thead><tbody>${cc.map((c) => `<tr><td>${escape(c.case)}</td><td class="small" data-label="Court">${escape(c.court)}</td><td class="small nw" data-label="Date">${escape(apDate(c.date))}</td><td class="small" data-label="Offense">${escape(c.crime)}</td><td class="small" data-label="What the read did">${escape(c.role)}</td><td class="small" data-label="Record">${escape(c.outcome)}</td></tr>`).join("")}</tbody></table>`;
-    cs.appendChild(ct); cs.appendChild(cite([...new Set(cc.flatMap((c) => c.sources))], 2)); host.appendChild(cs);
+    // each record carries its own sources, so no case is left without one behind a "more" button
+    ct.querySelectorAll("tbody tr").forEach((tr, i) => tr.lastElementChild!.appendChild(cite(cc[i]!.sources, 2)));
+    cs.appendChild(ct); host.appendChild(cs);
   }
   // National
   const ns = el("section", "source-block"); ns.id = "national";

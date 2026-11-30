@@ -11,7 +11,7 @@ export const SourceSchema = z.object({
   date: z.string().min(4),
   lastVerified: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
 });
-export const SourcesFile = z.object({ sources: z.array(SourceSchema) }).passthrough();
+export const SourcesFile = z.object({ linksTested: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), sources: z.array(SourceSchema) }).passthrough();
 
 const Fact = z.object({ k: z.string(), v: z.string(), sources: ids });
 
