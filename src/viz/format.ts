@@ -5,6 +5,8 @@ export const int = (n: number): string => Math.round(n).toLocaleString("en-US");
 
 /** One decimal, trailing ".0" dropped: 33.9, 82.7, 39. */
 export const dec1 = (n: number): string => { const r = Math.round(n * 10) / 10; return Number.isInteger(r) ? int(r) : r.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 }); };
+/** Always one decimal, for a column of chart labels that should line up: 50.0, not 50. */
+export const fix1 = (n: number): string => n.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 /** Large counts in words for headlines and labels: 638.7 million, 1.1 million, 83,345. */
 export function big(n: number, digits = 1): string {

@@ -30,6 +30,8 @@
   "HomeDepot": "Home Depot"
 },
  "map": {
+  "(Covered) Eastpointe Police Department": "police",
+  "(Covered) Saint Clair Shores Police Department": "police",
   "Accomack County Sheriff's Office": "police",
   "Adams County Sheriff's Office": "police",
   "Adrian Police Department": "police",
@@ -260,6 +262,7 @@
   "San Diego Sheriff Department": "police",
   "San Francisco Police Department": "police",
   "San Gabriel Police Department": "police",
+  "San Jose Police Department": "police",
   "San Leandro Police Department": "police",
   "San Luis Police Department": "police",
   "San Marino Police Department": "police",

@@ -32,14 +32,14 @@ export function citiesFigure(rows: City[], snapshot: string, ctx: Ctx, o: { leve
     out += line(x(0), T - 4, x(0), T + list.length * rowH, { class: "baseline" });
     return svg(W, T + list.length * rowH + 4, out, { cls: narrow ? "v-narrow" : "v-wide", label: `Bar chart of mapped Flock cameras inside city limits: ${list[0]!.name} has the most, ${int(max)}.` });
   };
-  const table = dataTable(["City", "Cameras", "Population", "Per 100,000"], rows.map((c) => [placeName(c.name, c.usps), c.flock, c.pop ?? null, c.per100k == null ? null : Math.round(c.per100k)]), { caption: "Mapped Flock cameras inside city limits, the city’s population in 2024 and cameras per 100,000 residents" });
+  const table = dataTable(["City", "Cameras", "Population", "Per 100,000"], rows.map((c) => [placeName(c.name, c.usps), c.flock, c.pop ?? null, c.per100k == null ? null : Math.round(c.per100k)]), { caption: "Mapped Flock cameras inside city limits, the city’s population in 2025 and cameras per 100,000 residents" });
   // the cities in the table with more cameras per resident than the one with the most cameras
   const denser = rows.filter((c) => c.per100k != null && list[0]!.per100k != null && c.per100k > list[0]!.per100k).sort((a, b) => b.per100k! - a.per100k!);
   // the takeaway the headline does not already give: how far ahead the first city is
   const ratio = list[0]!.flock / list[1]!.flock;
   const title = ratio >= 2 ? `${list[0]!.name} has more than twice as many mapped Flock cameras as any other city` : `${list[0]!.name} has the most mapped Flock cameras of any city`;
   const per = denser.length ? `Among the ${rows.length} cities in the full table, under “Show the data,” ${denser.map((c) => c.name).slice(0, -1).join(", ")}${denser.length > 1 ? " and " : ""}${denser[denser.length - 1]!.name} have more mapped Flock cameras per resident than ${list[0]!.name}. ` : "";
-  return frame("cities", cfg(title, `Flock cameras mapped inside city limits as of ${snapshot}: the 15 largest counts, and the number per 100,000 residents`, ["deflock-tiles-2026", "census-boundaries-2024", "census-places-pop-2024"], [`${per}Counts are inside each city’s 2024 Census boundary, and population is the Census Bureau’s estimate for 2024. Mapped counts include cameras run by businesses, homeowner groups and state police inside city limits, and miss any camera no volunteer has tagged.`]), ctx, draw(WIDE, false) + draw(NARROW, true), { table, level: o.level });
+  return frame("cities", cfg(title, `Flock cameras mapped inside city limits as of ${snapshot}: the 15 largest counts, and the number per 100,000 residents`, ["deflock-tiles-2026", "census-boundaries-2024", "census-places-pop-2025"], [`${per}Counts are inside each city’s 2024 Census boundary, and population is the Census Bureau’s estimate for 2025. Mapped counts include cameras run by businesses, homeowner groups and state police inside city limits, and miss any camera no volunteer has tagged.`]), ctx, draw(WIDE, false) + draw(NARROW, true), { table, level: o.level });
 }
 
 /** Texas: the $1 fee, the grants, the cameras, the governor's order and the switch-offs; Dallas's 684 cameras as squares. */

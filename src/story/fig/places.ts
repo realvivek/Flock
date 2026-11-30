@@ -1,6 +1,6 @@
 /** Where the cameras are: states ranked by rate, and the county lookup with the distribution of county rates. */
 import { escape } from "../../lib/escape.ts";
-import { apState, dec1, int } from "../../viz/format.ts";
+import { apState, dec1, fix1, int } from "../../viz/format.ts";
 import { g, line, rect, svg, text, label, hbar, tip, linScale, WIDE, NARROW } from "../../viz/svg.ts";
 import { frame, dataTable, type Ctx } from "../frame.ts";
 import type { FigureCfg } from "../schema.ts";
@@ -28,14 +28,14 @@ export function statesFigure(cfg: FigureCfg, ctx: Ctx, states: StatesFile): stri
       const body = rect(0, y, W, rowH, { fill: "transparent" })
         + text(L - 8, y + rowH / 2 + fs * 0.35, name, { "text-anchor": "end", "font-size": fs, "font-weight": hi ? 700 : 400, fill: hi ? "var(--ink)" : "var(--ink-2)" })
         + hbar(x(0), y + (rowH - barH) / 2, x(r.per100k!) - x(0), barH, 1.5, { class: `mark ${hi ? "c-hi" : "c-ctx"}` })
-        + label(x(r.per100k!) + 5, y + rowH / 2 + fs * 0.35, dec1(r.per100k!), { "font-size": fs - 0.5, "font-weight": hi ? 700 : 500, fill: "var(--ink)" });
+        + label(x(r.per100k!) + 5, y + rowH / 2 + fs * 0.35, fix1(r.per100k!), { "font-size": fs - 0.5, "font-weight": hi ? 700 : 500, fill: "var(--ink)" });
       out += tip(body, `${dec1(r.per100k!)} per 100,000`, `${r.name}: ${int(r.flock)} mapped Flock cameras`, { class: "row" });
     });
     // the break between the highest and the lowest
     const by = yOf(top.length) - gapH / 2;
     const gap = narrow ? 18 : 10;
     out += line(0, by - gap, W, by - gap, { stroke: "var(--rule-2)", "stroke-dasharray": "2 3" }) + line(0, by + gap, W, by + gap, { stroke: "var(--rule-2)", "stroke-dasharray": "2 3" });
-    const note = `${mid.length} more, from ${mid[0]!.name} (${dec1(mid[0]!.per100k!)}) to ${mid[mid.length - 1]!.name} (${dec1(mid[mid.length - 1]!.per100k!)}), in the table`;
+    const note = `${mid.length} more, from ${mid[0]!.name} (${dec1(mid[0]!.per100k!)}) to ${mid[mid.length - 1]!.name} (${dec1(mid[mid.length - 1]!.per100k!)}), under “Show the data”`;
     const noteAttrs = { "font-size": 12, "font-style": "italic", fill: "var(--ink-3)", "font-family": "var(--serif)" };
     // on a phone the note takes two lines between the dotted rules
     if (narrow) { const [a, b] = note.split(" to "); out += label(0, by - 1, `${a} to`, noteAttrs) + label(0, by + 7 + 5, b!, noteAttrs); }
@@ -47,7 +47,7 @@ export function statesFigure(cfg: FigureCfg, ctx: Ctx, states: StatesFile): stri
     out += text(ux + 5, T - 32, `U.S. rate, ${dec1(states.usRate)}`, { "font-size": fs, "font-weight": 600, fill: "var(--ink)" });
     return svg(W, H, out, { cls: narrow ? "v-narrow" : "v-wide", label: `Bar chart of mapped Flock cameras per 100,000 residents in the 10 highest and five lowest states. Georgia is highest at ${dec1(rows[0]!.per100k!)}; New Hampshire lowest at ${dec1(rows[rows.length - 1]!.per100k!)}; the U.S. rate is ${dec1(states.usRate)}.` });
   };
-  const table = dataTable(["State", "Flock cameras", "Per 100,000", "All readers", "Population"], rows.map((r) => [r.name, r.flock, r.per100k == null ? null : r.per100k.toFixed(1), r.all, r.pop]), { caption: `${cfg.title}: mapped Flock cameras, per 100,000 residents, all mapped readers and population in 2024` });
+  const table = dataTable(["State", "Flock cameras", "Per 100,000", "All readers", "Population"], rows.map((r) => [r.name, r.flock, r.per100k == null ? null : r.per100k.toFixed(1), r.all, r.pop]), { caption: `${cfg.title}: mapped Flock cameras, per 100,000 residents, all mapped readers and population in 2025` });
   return frame("states", cfg, ctx, draw(WIDE, false) + draw(NARROW, true), { table });
 }
 

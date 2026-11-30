@@ -631,7 +631,7 @@
   "scale": [
     {
       "k": "Cameras",
-      "v": "115,437 Flock cameras mapped by OpenStreetMap contributors as of Oct. 8, 2026, 115,249 of them in the 50 states and D.C.; Flock says it operates in more than 6,000 communities in 49 states (July 2026)",
+      "v": "117,434 Flock cameras mapped by OpenStreetMap contributors as of Nov. 29, 2026, 117,221 of them in the 50 states and D.C.; Flock says it operates in more than 6,000 communities in 49 states (July 2026)",
       "sources": [
         "wikipedia-flock",
         "deflock-tiles-2026"

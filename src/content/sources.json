@@ -1591,26 +1591,26 @@
       "title": "DeFlock hourly camera tiles: every OpenStreetMap surveillance camera tagged as a plate reader, with make, operator and direction (PMTiles archive, ODbL)",
       "publisher": "DeFlock",
       "url": "https://tiles.dontgetflocked.com/cameras-us-hourly.json",
-      "date": "2026-10-08",
-      "lastVerified": "2026-10-08"
+      "date": "2026-11-29",
+      "lastVerified": "2026-11-29"
     },
     {
-      "id": "census-pop-2024",
+      "id": "census-pop-2025",
       "kind": "government",
-      "title": "Annual estimates of the resident population for states and counties, Vintage 2024 (NST-EST2024, CO-EST2024)",
+      "title": "Annual estimates of the resident population for states and counties, Vintage 2025 (NST-EST2025, CO-EST2025)",
       "publisher": "U.S. Census Bureau",
       "url": "https://www.census.gov/programs-surveys/popest/data/tables.html",
-      "date": "2025-03",
-      "lastVerified": "2026-10-08"
+      "date": "2026-03",
+      "lastVerified": "2026-11-29"
     },
     {
-      "id": "census-places-pop-2024",
+      "id": "census-places-pop-2025",
       "kind": "government",
-      "title": "Annual estimates of the resident population for incorporated places, Vintage 2024 (SUB-EST2024)",
+      "title": "Annual estimates of the resident population for incorporated places, Vintage 2025 (SUB-EST2025)",
       "publisher": "U.S. Census Bureau",
-      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024.csv",
-      "date": "2025-05",
-      "lastVerified": "2026-10-09"
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv",
+      "date": "2026-05",
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "census-boundaries-2024",
@@ -1620,6 +1620,15 @@
       "url": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
       "date": "2025",
       "lastVerified": "2026-10-08"
+    },
+    {
+      "id": "pew-flock-2026",
+      "kind": "independent",
+      "title": "What We Know – and Don’t Know – About Flock’s License Plate Cameras (an analysis of 109,577 Flock cameras on OpenStreetMap as of Sept. 17, 2026)",
+      "publisher": "Pew Research Center (Skyler Seets)",
+      "url": "https://www.pewresearch.org/short-reads/2026/11/09/what-we-know-and-dont-know-about-flocks-license-plate-cameras/",
+      "date": "2026-11-09",
+      "lastVerified": "2026-11-29"
     },
     {
       "id": "osm-windsor-2026",

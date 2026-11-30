@@ -9,7 +9,7 @@
 //                                       gzip-compressed binary: x and y as delta-coded Uint16, a class byte
 //   public/data/story/states.topo.json  state shapes in the same projected frame
 //   public/data/story/counties.topo.json county shapes in the same frame (loaded only by the county lookup)
-//   public/data/story/states.json       Flock and all-make counts, 2024 population and rates by state
+//   public/data/story/states.json       Flock and all-make counts, 2025 population and rates by state
 //   public/data/story/counties.json     the same by county (the lookup table)
 //   public/data/story/operators.json    makes, operator classes and the largest named operators
 //   public/data/story/completeness.json mapped cameras inside city limits against published counts
@@ -189,8 +189,8 @@ const countyIdx = polygonIndex(counties.features, (f) => f.properties.GEOID);
 const countyProps = new Map(counties.features.map((f) => [f.properties.GEOID, f.properties]));
 
 // population
-const popCounty = new Map(csv("co-est2024-alldata.csv", "latin1").filter((r) => r.SUMLEV === "050").map((r) => [r.STATE + r.COUNTY, { pop: +r.POPESTIMATE2024, name: r.CTYNAME, state: r.STNAME }]));
-const popState = new Map(csv("NST-EST2024-ALLDATA.csv").filter((r) => r.SUMLEV === "040").map((r) => [r.STATE, { pop: +r.POPESTIMATE2024, name: r.NAME }]));
+const popCounty = new Map(csv("co-est2025-alldata.csv", "latin1").filter((r) => r.SUMLEV === "050").map((r) => [r.STATE + r.COUNTY, { pop: +r.POPESTIMATE2025, name: r.CTYNAME, state: r.STNAME }]));
+const popState = new Map(csv("NST-EST2025-ALLDATA.csv").filter((r) => r.SUMLEV === "040").map((r) => [r.STATE, { pop: +r.POPESTIMATE2025, name: r.NAME }]));
 
 // assign
 let fallback = 0, unassigned = 0;
@@ -357,10 +357,10 @@ const byPlace = new Map();
 for (const c of flockCams) { const g = placeIdx.find(c.lon, c.lat); if (g) byPlace.set(g, (byPlace.get(g) ?? 0) + 1); }
 // Census names consolidated governments by their legal form ("Indianapolis city (balance)"); keep the city's name.
 const cleanPlace = (n) => n.replace(/ \(balance\)$/, "").replace(/ city$/, "").replace(/[-/][A-Z][A-Za-z ]* (metropolitan|metro|unified|consolidated) government$/, "").replace(/^Lexington-Fayette$/, "Lexington");
-// Each place's Vintage 2024 population, for the cameras per 100,000 residents beside each count
-const popPlace = new Map(csv("sub-est2024.csv", "latin1").filter((r) => r.SUMLEV === "162").map((r) => [r.STATE + r.PLACE, +r.POPESTIMATE2024]));
+// Each place's Vintage 2025 population, for the cameras per 100,000 residents beside each count
+const popPlace = new Map(csv("sub-est2025.csv", "latin1").filter((r) => r.SUMLEV === "162").map((r) => [r.STATE + r.PLACE, +r.POPESTIMATE2025]));
 const cities = [...byPlace.entries()].sort((a, b) => b[1] - a[1]).slice(0, 25).map(([g, n]) => { const pop = popPlace.get(g) ?? null; return { geoid: g, name: cleanPlace(placeById.get(g).NAME), usps: placeById.get(g).STUSPS, flock: n, pop, per100k: pop ? Math.round(n / pop * 1e6) / 10 : null }; });
-write(OUT, "cities.json", { snapshot: snapshot.slice(0, 10), sources: ["deflock-tiles-2026", "census-boundaries-2024", "census-places-pop-2024"], rows: cities });
+write(OUT, "cities.json", { snapshot: snapshot.slice(0, 10), sources: ["deflock-tiles-2026", "census-boundaries-2024", "census-places-pop-2025"], rows: cities });
 log("cities:", cities.slice(0, 10).map((c) => `${c.name} ${c.usps} ${c.flock}`).join("; "));
 const completeness = WANT.map((w, i) => ({ place: w.name === "Lexington-Fayette" ? "Lexington" : w.name, usps: w.usps, published: w.published, when: w.when, what: w.what, sources: w.sources, ...(wantIds[i] ? (placeCounts.get(wantIds[i]) ?? { mapped: 0, police: 0, other: 0, untagged: 0 }) : { mapped: null }) }));
 write(OUT, "completeness.json", completeness);
@@ -421,18 +421,18 @@ write(OUT, "operators.json", {
   topNamed,
 });
 const csvRow = (a) => a.map((v) => (v == null ? "" : /[",]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v)).join(",");
-fs.writeFileSync(path.join(OUT, "cameras-by-state.csv"), ["state,usps,flock_cameras,all_plate_readers,population_2024,flock_per_100k"].concat(stateRows.map((r) => csvRow([r.name, r.usps, r.flock, r.all, r.pop, r.per100k]))).join("\n") + "\n");
-fs.writeFileSync(path.join(OUT, "cameras-by-county.csv"), ["fips,county,usps,flock_cameras,all_plate_readers,population_2024,flock_per_100k"].concat(countyRows.map((r) => csvRow([r.fips, r.name, r.usps, r.flock, r.all, r.pop, r.per100k]))).join("\n") + "\n");
+fs.writeFileSync(path.join(OUT, "cameras-by-state.csv"), ["state,usps,flock_cameras,all_plate_readers,population_2025,flock_per_100k"].concat(stateRows.map((r) => csvRow([r.name, r.usps, r.flock, r.all, r.pop, r.per100k]))).join("\n") + "\n");
+fs.writeFileSync(path.join(OUT, "cameras-by-county.csv"), ["fips,county,usps,flock_cameras,all_plate_readers,population_2025,flock_per_100k"].concat(countyRows.map((r) => csvRow([r.fips, r.name, r.usps, r.flock, r.all, r.pop, r.per100k]))).join("\n") + "\n");
 fs.writeFileSync(path.join(OUT, "operator-classes.csv"), ["operator_as_tagged,flock_cameras,class"].concat([...opCounts.entries()].sort((a, b) => b[1] - a[1]).map(([o, n]) => csvRow([o, n, classOf(o)]))).join("\n") + "\n");
 const versions = { v1: cams.filter((c) => c.osmVersion === 1).length };
 write(OUT, "meta.json", {
   snapshot: snapshot.slice(0, 10), built: new Date().toISOString().slice(0, 10), frame: FRAME, projection: { name: "geoAlbersUsa", scale, translate },
   cameras: { total: cams.length, flock: flockTotal, onMap: pts.length, offMap, offMapFlock, assignedByFallback: fallback, unassigned, neverEditedShare: Math.round(versions.v1 / cams.length * 1000) / 10 },
-  sources: ["deflock-tiles-2026", "census-pop-2024", "census-boundaries-2024"],
-  licence: "Camera positions © OpenStreetMap contributors, ODbL 1.0, via DeFlock. Population: U.S. Census Bureau, Vintage 2024 estimates. Boundaries and roads: U.S. Census Bureau 2024 cartographic boundary and TIGER/Line files.",
+  sources: ["deflock-tiles-2026", "census-pop-2025", "census-boundaries-2024"],
+  licence: "Camera positions © OpenStreetMap contributors, ODbL 1.0, via DeFlock. Population: U.S. Census Bureau, Vintage 2025 estimates. Boundaries and roads: U.S. Census Bureau 2024 cartographic boundary and TIGER/Line files.",
 });
 // ---- stats.json: every number the story's text uses, each with the sources behind it --------------------------------
-const CAM = ["deflock-tiles-2026"], POP = ["deflock-tiles-2026", "census-pop-2024", "census-boundaries-2024"];
+const CAM = ["deflock-tiles-2026"], POP = ["deflock-tiles-2026", "census-pop-2025", "census-boundaries-2024"];
 const st = (value, sources, note) => ({ value, sources, ...(note ? { note } : {}) });
 const rank51 = s51.slice().sort((a, b) => b.per100k - a.per100k);
 const countiesUS = countyRows.filter((r) => r.usps !== "PR");

@@ -32,7 +32,7 @@
       "title": "Where the cameras are",
       "blocks": [
         { "p": "Flock says it operates in [more than 6,000 communities in 49 states](src:wikipedia-flock). Volunteers have mapped {{usFlock}} Flock cameras in the 50 states and the District of Columbia, about {{usRate|round}} for every 100,000 residents." },
-        { "p": "California and Texas have the most, {{mostStates.0.flock}} and {{mostStates.1.flock}}. Per resident, Georgia leads, followed by Ohio, Texas, Indiana and Alabama. New Hampshire has the fewest per resident: {{bottomStates.0.flock}} mapped cameras, {{bottomStates.0.rate}} for every 100,000 people." },
+        { "p": "California and Texas have the most, {{mostStates.0.flock}} and {{mostStates.1.flock}}. Per resident, Georgia leads, followed by Ohio, Texas, Alabama and Indiana. New Hampshire has the fewest per resident: {{bottomStates.0.flock}} mapped cameras, {{bottomStates.0.rate}} for every 100,000 people." },
         { "fig": "states" },
         { "fig": "lookup" }
       ]
@@ -139,7 +139,7 @@
       "kind": "methods",
       "title": "How this was made",
       "blocks": [
-        { "p": "Camera locations are OpenStreetMap nodes tagged as license plate readers, as served by [DeFlock’s hourly map tiles](src:deflock-tiles-2026), read on {{snapshot|date}}, and pinned with a checksum. Each was assigned to a county with the Census Bureau’s [2024 boundary files](src:census-boundaries-2024) and compared with [Vintage 2024 population estimates](src:census-pop-2024). Rates cover the 50 states and the District of Columbia; the national total of {{mappedFlock}} Flock cameras also includes {{outsideStates}} in Puerto Rico and elsewhere." },
+        { "p": "Camera locations are OpenStreetMap nodes tagged as license plate readers, as served by [DeFlock’s hourly map tiles](src:deflock-tiles-2026), read on {{snapshot|date}}, and pinned with a checksum. Each was assigned to a county with the Census Bureau’s [2024 boundary files](src:census-boundaries-2024) and compared with [Vintage 2025 population estimates](src:census-pop-2025). Rates cover the 50 states and the District of Columbia; the national total of {{mappedFlock}} Flock cameras also includes {{outsideStates}} in Puerto Rico and elsewhere. Working from OpenStreetMap as of Sept. 17, 2026, the Pew Research Center counted [109,577 Flock cameras](src:pew-flock-2026) and found the same three states highest per resident: Georgia, Ohio and Texas." },
         { "p": "“Mapped” means recorded by volunteers. A camera nobody has tagged is missing, a removed camera can remain until someone deletes it, and a make or operator is known only when a mapper added it. DeFlock, whose copy of the map is used here, campaigns against the cameras; the records themselves are on OpenStreetMap, where anyone can check or correct them." },
         { "p": "Outcome figures come from the agencies’ own reports and audits, quoted with their definitions and periods; they are not combined across agencies. Every number on this page is listed with its source in the project’s [fact-check ledger](https://github.com/realvivek/Flock/blob/main/docs/fact-check.md), and the counts are available as files: [cameras by state](data/story/cameras-by-state.csv), [by county](data/story/cameras-by-county.csv) and the [operator classes](data/story/operator-classes.csv)." },
         { "p": "Camera positions © OpenStreetMap contributors, available under the Open Database License. Population and boundaries: U.S. Census Bureau. This page does not describe ways to avoid or disable the cameras." }
@@ -156,14 +156,14 @@
     "states": {
       "title": "Georgia has the most mapped Flock cameras per resident",
       "sub": "Mapped Flock cameras for every 100,000 residents in the 10 highest and five lowest states",
-      "notes": ["Population estimates for July 1, 2024. Rates cover the 50 states and D.C.; the national total also counts {{outsideStates}} Flock cameras outside them, most in Puerto Rico."],
-      "sources": ["deflock-tiles-2026", "census-pop-2024"]
+      "notes": ["Population estimates for July 1, 2025. States are ranked before rounding. The U.S. rate covers the 50 states and D.C. and leaves out {{outsideStates}} mapped Flock cameras elsewhere, most in Puerto Rico."],
+      "sources": ["deflock-tiles-2026", "census-pop-2025"]
     },
     "lookup": {
       "title": "Look up a county",
       "sub": "Mapped Flock cameras and the rate per 100,000 residents",
       "notes": ["Counties in Connecticut are its nine planning regions, as the Census Bureau now reports them."],
-      "sources": ["deflock-tiles-2026", "census-pop-2024", "census-boundaries-2024"]
+      "sources": ["deflock-tiles-2026", "census-pop-2025", "census-boundaries-2024"]
     },
     "operators": {
       "title": "Where an operator is recorded, most are police or sheriffs",
