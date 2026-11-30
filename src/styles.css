@@ -19,7 +19,7 @@
   --bg-3: #efefec;
   --ink: #121212;
   --ink-2: #333333;
-  --ink-3: #727272;
+  --ink-3: #707070; /* 4.5:1 or better on --bg-2 for 11-pixel labels, 4.9:1 on white */
   --rule: #e2e2e2;
   --rule-2: #c7c7c7;
   --rule-strong: #121212;

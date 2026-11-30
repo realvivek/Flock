@@ -89,7 +89,7 @@ jobs:
           # until the next deploy purges it — require five clean reads in a row.
           OK=0
           for i in $(seq 1 40); do
-            if curl -sf "$URL" | grep -q "Anatomy of a Flock camera"; then OK=$((OK+1)); else OK=0; fi
+            if curl -sf "$URL" | grep -qi "Anatomy of a Flock camera"; then OK=$((OK+1)); else OK=0; fi
             echo "content check $i: streak $OK"
             [ "$OK" -ge 5 ] && { echo "LIVE AND STABLE: $URL"; echo "- Live: $URL" >> "$GITHUB_STEP_SUMMARY"; exit 0; }
             sleep 5

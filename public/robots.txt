@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realvivek.github.io/Flock/sitemap.xml

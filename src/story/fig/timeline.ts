@@ -12,7 +12,7 @@ export function timelineFigure(cfg: FigureCfg, ctx: Ctx, events: TimelineEvent[]
   const items = events.map((e) => {
     const when = e.precision === "day" ? apDate(e.date, { year: false }) : apDate(e.date).replace(/ \d{4}$/, "");
     const src = sourceLine(e.sources, ctx, "Source").replace('<p class="fig-src">', '<p class="tml-src">');
-    return `<li class="tml-ev k-${e.kind}"><span class="tml-when">${escape(when)}</span><span class="tml-m k-${e.kind}" aria-label="${escape(KIND[e.kind])}"></span><div class="tml-body"><p class="tml-where">${escape(e.where)}</p><p class="tml-text">${escape(e.text)}</p>${src}</div></li>`;
+    return `<li class="tml-ev k-${e.kind}"><span class="tml-when">${escape(when)}</span><span class="tml-m k-${e.kind}" role="img" aria-label="${escape(KIND[e.kind])}"></span><div class="tml-body"><p class="tml-where">${escape(e.where)}</p><p class="tml-text">${escape(e.text)}</p>${src}</div></li>`;
   }).join("");
   return frame("timeline", { ...cfg, notes: [rule] }, ctx, `${legend}<ol class="tml">${items}</ol>`);
 }

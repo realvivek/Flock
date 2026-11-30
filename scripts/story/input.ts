@@ -85,7 +85,7 @@ export function renderPage(root: string, id: string): RenderedPage {
     }
   })();
   return {
-    meta: renderPageMeta(cfg, ctx),
+    meta: renderPageMeta(cfg, ctx, id),
     // each page carries the date it last changed, so a new source elsewhere does not redate it
     head: renderPageHead(cfg, ctx, cfg.updated),
     // the parts explorer spans the page; the other opening figures keep the reading column

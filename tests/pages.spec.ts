@@ -19,6 +19,9 @@ test.describe("without JavaScript", () => {
       expect(title.length, id).toBeGreaterThan(20);
       expect(await page.title(), id).toBe(`${title} · Anatomy of a Flock Camera`);
       await expect(page.locator('meta[property="og:title"]'), id).toHaveAttribute("content", title);
+      // each page names its own published address, for search engines and share cards
+      await expect(page.locator('link[rel="canonical"]'), id).toHaveAttribute("href", `https://realvivek.github.io/Flock/${id}/`);
+      await expect(page.locator('meta[property="og:url"]'), id).toHaveAttribute("content", `https://realvivek.github.io/Flock/${id}/`);
       // the deck keeps month and day together with a no-break space; the share text need not
       const deck = (await page.locator(".page-head .deck").textContent())!.replace(/\u00a0/g, " ").trim();
       expect(deck.length, id).toBeGreaterThan(60);
@@ -26,6 +29,9 @@ test.describe("without JavaScript", () => {
       await expect(page.locator(".page-head .dateline time"), id).toHaveText(/^Updated (Jan\.|Feb\.|March|April|May|June|July|Aug\.|Sept\.|Oct\.|Nov\.|Dec\.) \d{1,2}, \d{4}$/);
       if (heads[id]!.lead) await expect(page.locator(".page-lead .fig .fig-title"), id).toHaveCount(1);
     }
+    await page.goto("/", { waitUntil: "commit" });
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://realvivek.github.io/Flock/");
+    await expect(page.locator('meta[property="og:url"]')).toHaveAttribute("content", "https://realvivek.github.io/Flock/");
   });
 });
 

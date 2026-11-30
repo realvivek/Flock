@@ -9,16 +9,22 @@ import { inline, stat, asH2, type Ctx } from "./frame.ts";
 import type { PageHeadCfg } from "./schema.ts";
 
 const SITE = "Anatomy of a Flock Camera";
+/** Where the site is published; every page names its own address there as canonical. */
+export const SITE_URL = "https://realvivek.github.io/Flock/";
 
 /** Markup as plain text, for the title and share tags: numbers resolved, links reduced to their words. */
 export function plain(md: string, ctx: Ctx): string {
   return md.replace(/\{\{([\w.]+)(?:\|(\w+))?\}\}/g, (_, k: string, f?: string) => stat(k, f, ctx)).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "$1");
 }
 
-export function renderPageMeta(cfg: PageHeadCfg, ctx: Ctx): string {
-  const t = plain(cfg.title, ctx), d = plain(cfg.description ?? cfg.deck, ctx);
+export function renderPageMeta(cfg: PageHeadCfg, ctx: Ctx, id: string): string {
+  const t = plain(cfg.title, ctx), d = plain(cfg.description ?? cfg.deck, ctx), url = `${SITE_URL}${id}/`;
   return `<title>${escape(t)} · ${SITE}</title>
     <meta name="description" content="${escape(d)}" />
+    <link rel="canonical" href="${url}" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="${SITE}" />
+    <meta property="og:url" content="${url}" />
     <meta property="og:title" content="${escape(t)}" />
     <meta property="og:description" content="${escape(d)}" />`;
 }

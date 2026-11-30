@@ -36,7 +36,7 @@ export async function bootEngine(canvas: HTMLCanvasElement, o: { still?: boolean
       const adapter = gpu ? await gpu.requestAdapter().catch(() => null) : null;
       const software = !adapter || adapter.isFallbackAdapter === true || /swiftshader|llvmpipe|software/i.test(`${adapter.info?.vendor ?? ""} ${adapter.info?.architecture ?? ""}`);
       if (ok && !software) {
-        const engine = new WebGPUEngine(canvas, { antialias: true, adaptToDeviceRatio: false, powerPreference: "high-performance", premultipliedAlpha: false });
+        const engine = new WebGPUEngine(canvas, { antialias: true, adaptToDeviceRatio: false, powerPreference: "high-performance", premultipliedAlpha: false, canvasTabIndex: 0 });
         await engine.initAsync();
         engine.setHardwareScalingLevel(1 / dpr);
         return { engine, backend: "webgpu", tier };
@@ -45,7 +45,7 @@ export async function bootEngine(canvas: HTMLCanvasElement, o: { still?: boolean
       console.warn("WebGPU init failed, falling back to WebGL2", e);
     }
   }
-  const engine = new Engine(canvas, true, { adaptToDeviceRatio: false, powerPreference: "high-performance", preserveDrawingBuffer: !!o.still, stencil: true, alpha: !!o.still, premultipliedAlpha: false }, false);
+  const engine = new Engine(canvas, true, { canvasTabIndex: 0, adaptToDeviceRatio: false, powerPreference: "high-performance", preserveDrawingBuffer: !!o.still, stencil: true, alpha: !!o.still, premultipliedAlpha: false }, false);
   engine.setHardwareScalingLevel(o.still ? 1 : 1 / dpr);
   return { engine, backend: "webgl2", tier };
 }

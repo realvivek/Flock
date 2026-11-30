@@ -38,7 +38,7 @@ export function priceFigure(cfg: FigureCfg, ctx: Ctx): string {
     out += label(narrow ? W - R : s1 + 6, y(3000) - 9, narrow ? "New cameras: $3,000 from April 2023" : "New cameras: $3,000 from April 1, 2023", { "font-size": 12, "font-weight": 700, fill: "var(--ink)", "text-anchor": narrow ? "end" : "start" });
     // existing cameras kept $2,500 until renewal: Jan. 1, 2024, in Grafton, Wis., and Derby, Kan.
     out += path(`M${s1} ${y(2500)} H${sr} V${y(3000)}`, { fill: "none", stroke: "var(--ink)", "stroke-width": 1.5, "stroke-dasharray": "4 3" });
-    out += label(s1, y(2500) + 19, narrow ? "Renewals: Jan. 2024" : "Renewals: from Jan. 1, 2024, in Grafton, Wis.", { "font-size": 12, fill: "var(--ink)" });
+    out += label(s1, y(2500) + 19, narrow ? "Renewals: January 2024" : "Renewals: from Jan. 1, 2024, in Grafton, Wis.", { "font-size": 12, fill: "var(--ink)" });
     // documented prices
     for (const p of POINTS) {
       const cx = x(yr(p.date)), cy = y(p.price);

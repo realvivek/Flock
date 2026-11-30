@@ -10,8 +10,7 @@
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "check:sources": "tsx scripts/check-sources.ts",
     "check:links": "tsx scripts/check-links.ts",
-    "models": "python3 tools/blender/build_all.py && npm run models:optimize",
-    "models:optimize": "tsx scripts/optimize-models.ts",
+    "models": "python3 tools/blender/build_all.py",
     "test": "playwright test",
     "typecheck": "tsc --noEmit",
     "stills": "python3 tools/blender/render_stills.py public/stills manifest"

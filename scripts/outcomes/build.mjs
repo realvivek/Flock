@@ -11,7 +11,7 @@ const CACHE = path.join(ROOT, "data/outcomes/geocode-cache.json");
 const read = (f) => JSON.parse(fs.readFileSync(path.join(SRC, f), "utf8"));
 const cache = fs.existsSync(CACHE) ? JSON.parse(fs.readFileSync(CACHE, "utf8")) : {};
 const saveCache = () => fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
-const UA = "flock-anatomy-site/1.0 (https://realvivek.github.io/Flock/; yalmnchl@gmail.com)";
+const UA = "flock-anatomy-site/1.0 (https://github.com/realvivek/Flock)";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let lastReq = 0;
 async function nominatim(q) {

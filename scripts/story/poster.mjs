@@ -12,7 +12,8 @@ const ROOT = path.resolve(import.meta.dirname, "../..");
 const base = process.argv[2] ?? "http://127.0.0.1:4173/";
 const browser = await chromium.launch({ executablePath: "/opt/pw-browsers/chromium" });
 async function shot(width, height, out, step) {
-  const page = await browser.newPage({ viewport: { width, height: height + 48 }, deviceScaleFactor: 1 });
+  // the header is hidden and the map forced to the full viewport, so the image is exactly width x height
+  const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: 1 });
   await page.goto(`${base}?poster`, { waitUntil: "commit" });
   await page.waitForFunction(() => window.__flock?.state.ready === true, null, { timeout: 60_000 });
   await page.addStyleTag({ content: "html{scroll-behavior:auto!important}.topbar,.scrolly-steps,.totop,.map-legend,.map-credit{visibility:hidden!important}.scrolly-graphic{top:0!important;height:100vh!important}" });
@@ -20,8 +21,8 @@ async function shot(width, height, out, step) {
   await page.evaluate((step) => document.querySelector(`.step[data-step="${step}"] .step-card`)?.scrollIntoView({ block: "center" }), step);
   await page.waitForFunction(() => window.__flock.state.tweens === 0 && window.__flock.state.busy === 0);
   await page.waitForTimeout(300);
-  const el = await page.locator(".scrolly-graphic");
-  await el.screenshot({ path: out, type: "jpeg", quality: 84 });
+  // the map fills the viewport; a fixed clip keeps the image at exactly width x height, whatever the rounding
+  await page.screenshot({ path: out, type: "jpeg", quality: 84, clip: { x: 0, y: 0, width, height } });
   await page.close();
   console.log(out);
 }

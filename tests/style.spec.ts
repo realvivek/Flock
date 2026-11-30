@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 /**
  * Times style across the visible text of every page, including text drawn in the browser, figure labels, the title,
  * share tags and tooltips: typographic quotes, AP dates, "percent" in prose, the Times's state abbreviations, American
- * spelling, numerals for 10 and up, no em dashes in sentences. Exceptions, each with a reason, are in
+ * spelling, numerals for 10 and up, months spelled out without a day, no em dashes in sentences. Exceptions, each with a reason, are in
  * tests/style-allow.json. STYLE_REPORT=1 lists the findings without failing.
  */
 const PAGES = ["", "deployments", "components", "data", "journey", "outcomes", "claims", "economics", "sources"];
@@ -14,6 +14,8 @@ const RULES: { rule: string; re: RegExp; prose?: boolean }[] = [
   { rule: "straight quote", re: /["']/ },
   { rule: "single quotes around a quotation", re: /(^|[\s(\[“])‘/ },
   { rule: "ISO date", re: /\b\d{4}-\d{2}-\d{2}\b/ },
+  // AP: a month is abbreviated only with a day (Nov. 9, 2026), spelled out with a year alone (November 2026)
+  { rule: "abbreviated month without a day", re: /\b(Jan|Feb|Aug|Sept|Oct|Nov|Dec)\. \d{4}\b/ },
   { rule: "% in prose", re: /\d\s?%/, prose: true },
   { rule: "postal code after a place", re: new RegExp(`[a-z], (${STATES})\\b(?!-)`) },
   { rule: "British spelling", re: /\b(summaris|authoris|organis|recognis|realis|colour|behaviour|centre|offence|travell|cancell(?!ation)|labell|programme|licence|totall(?:ed|ing))\w*/i },
